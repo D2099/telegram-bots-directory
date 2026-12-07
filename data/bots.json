@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "last_fetched_at": "2026-11-30T13:23:53.175970+00:00",
-  "last_verified_label": "2026-11",
+  "last_fetched_at": "2026-12-07T13:05:56.197575+00:00",
+  "last_verified_label": "2026-12",
   "bots": [
     {
       "id": "botfather",
@@ -15,20 +15,20 @@
       "fetch": {
         "status": "ok",
         "http_code": 200,
-        "fetched_at": "2026-11-30T13:21:08.532806+00:00",
+        "fetched_at": "2026-12-07T13:03:27.025304+00:00",
         "title": "BotFather",
         "description": "BotFather is the one bot to rule them all. Use it to create new bot accounts and manage your existing bots.",
-        "extra_raw": "7 901 194 monthly users",
-        "monthly_users": 7901194,
+        "extra_raw": "7 845 807 monthly users",
+        "monthly_users": 7845807,
         "type": "bot",
         "is_verified": true,
-        "photo_url": "https://cdn1.telesco.pe/file/JDSykyTXtN4MMWOz6AOy8FXv5MhBpSJeKm9kKHN45jnDbb1ewNKxD52VYmOKyWf2jTuMysRubQlz97ZLpMGwA9jwRP93a8_rcopsn4jHtMy0_PYA32y_O_xK84q0A5pm7IKwfeoCkP6L8YjKQpOD68laDOKhJ44MfObeMMDUB1kPUrS6G8B7thOxP9AtH_LowvcMyjv6qU09wIeFgwH3Gb1IT9OC76Pw-5O-yi_wco33yjlFpIckAix3jY9nXyiW4eAqLq9d9UlW1iPq3BYx0E9m_p4e955ir5rR8C0phVKE566dNPDOZQbVwBIF5pPU_rDLeT2-zcOP63XBYPZa4w.jpg",
+        "photo_url": "https://cdn1.telesco.pe/file/d2VKpGvC65BVEH9nMa_Y5aac-fb1EYcp8lDQRN7l9g2zknD0cRH1HE0wchfi0sebr6abguQx7Zz6PtsowpRwmemQJNG5iRWKlKBMz5Od0Aru7oMaorLCICdm122k9vzf6VcGeBgpEhx9kU9WVOzKXES6ULTjteXkqszJuseQyBGc-84tjZCxvbToOQgfYXjs1bKrv5Qq-J92FQIjYBcvpmV3Lo0z5xGGJ2ab1y1ugtX-o2Pjb9jCJ2NBAQC-oSgquajfSRDL-3o_JNh5iLmNp5t-jZfwJ4N6iF_7QUqR23aF5AVi1RR0Oh9Ug5UiYR9wR4-rF3H__sR9KHjKYRiACw.jpg",
         "page_kind": "bot",
         "not_bot": false,
         "dead_streak": 0,
         "error_msg": null,
-        "checked_at": "2026-11-30T13:21:10.533792+00:00",
-        "last_ok_at": "2026-11-30T13:21:10.533792+00:00"
+        "checked_at": "2026-12-07T13:03:29.026435+00:00",
+        "last_ok_at": "2026-12-07T13:03:29.026435+00:00"
       },
       "tags": [
         "工具"
@@ -46,20 +46,20 @@
       "fetch": {
         "status": "ok",
         "http_code": 200,
-        "fetched_at": "2026-11-30T13:21:13.118481+00:00",
+        "fetched_at": "2026-12-07T13:03:29.319769+00:00",
         "title": "Group Help",
         "description": "🤖 This is the most complete Bot to help you manage your groups easily and safely!\n➡️ Add me in your group as Admin!",
-        "extra_raw": "2 833 820 monthly users",
-        "monthly_users": 2833820,
+        "extra_raw": "2 896 798 monthly users",
+        "monthly_users": 2896798,
         "type": "bot",
         "is_verified": false,
-        "photo_url": "https://cdn4.telesco.pe/file/ht4uNDpNDBuiCMhPmylVSsh2rjW49neWsn9UzdhsT1n20PHg5oAqfadIRTOTc0C4hk36T-4o1GKBJcpPAJMG-R4pu8ECdGW2w8xeeQkiTNvSNx8psV7da07DaZubbnqui4Bck74gQ3v3qMQMfd5TAppxz9FGgByvyhDPZ7r78OeSXuwtQ62tfZi9EDsxS3Shops0YbaaFwPILIUoYdsgJA_wK-Scdq-frlOZqSMpVBUhPfYKD51VKrkBgcqEj32lGdo5o3lDUApdz6mYnLCqoh_QV0NIpGkIGVsCqUmeWTFKUJQznKPBSTJ3APLVZoh7mVZ3rnNyGOG2RZyuvuSeJg.jpg",
+        "photo_url": "https://cdn4.telesco.pe/file/BygkAZ_syXCf9oM7gwB6cMBcx0G_j3s2xTZGBPjLhfkwWJlMg4ptL0KMQRFaTR6HKKSrftm2RstbN4Ji_FeMOegydTR45wh0ZqzHXFGL4vvXtKTvyVRjfUC_NVJ4_4usZGa-vc3JuoqfVuTGY21QRWcYCQym3516lpKWw3f6Wy2SSs60vxy7M9Um-w2M6FQlM9S4c2B4au1vCqWiTnV2m1PuoSRZi7bDVrj8BF2byZtMYI-nVUN5YFTNd-nVTX5dlzFs9MFPFURKlIFdTvpoOapDAC1BtprEo9___Ni0mwceeFFX_gS3l_2TyhRqrrfP4vaDedC_x1cyi_8MGXK1hQ.jpg",
         "page_kind": "bot",
         "not_bot": false,
         "dead_streak": 0,
         "error_msg": null,
-        "checked_at": "2026-11-30T13:21:15.119454+00:00",
-        "last_ok_at": "2026-11-30T13:21:15.119454+00:00"
+        "checked_at": "2026-12-07T13:03:31.320717+00:00",
+        "last_ok_at": "2026-12-07T13:03:31.320717+00:00"
       },
       "tags": [
         "群管",
@@ -79,20 +79,20 @@
       "fetch": {
         "status": "ok",
         "http_code": 200,
-        "fetched_at": "2026-11-30T13:21:16.266684+00:00",
+        "fetched_at": "2026-12-07T13:03:31.611373+00:00",
         "title": "Combot",
         "description": "Moderation, analytics, anti-spam, and content management for Telegram groups and channels. Since 2016",
-        "extra_raw": "609 369 monthly users",
-        "monthly_users": 609369,
+        "extra_raw": "581 089 monthly users",
+        "monthly_users": 581089,
         "type": "bot",
         "is_verified": false,
-        "photo_url": "https://cdn4.telesco.pe/file/Px4n75-Cp77BaKKOaMII01la8uZAgioi0GwW_t7rKQivq3SsqaHM0qelu5ywnCaOvSODK5Uee5WLU-lkByXgXK-ZYtF1yQULphP1wlbrfUiCmsmwV3AT2jvNBtTyCSPZQeK0S9HK99f9dhBNxkx0lF_lfzr9qSm2A_d69paM6DVf0sVzgh6NTcmvFA6oQ1Ygv-b2jYHJ6p4JPwy-8l1rGa1rSLhEzvznhVIV8AvwLTQSpeJZgVgcIrIrKpR6micwv9lMqcOGeY5RO1km3uioHT_ekB_2bbpEEHCJnQrHxNBgpZE24Eksm6lFDjG8b5l-KkR956x807qnuSmc6Bn6sA.jpg",
+        "photo_url": "https://cdn4.telesco.pe/file/twRrquJ0EV0dn0QFg_lAlo7hzwn0gLaV1WkbaJkXGOxG-TxvHL55ukfyBar7vjJv_4X4SMNmPL92CLzBncHbl8hPk00SLZNOvTgsMkMb5AOAVbbOLxSyqxiM2aEHDavtiYtSIGjv2jdX-MUdtDETUJnUoo6C5ejTShevSBj2i_IsO1I-YBig1oTZ9W8Rnyq_ROlEB24DzAfol9BJSfKt_6Sebs58VsVgPTSyg6u1AS5MN0J_I2v-n6zOHTNG9f0H5c-P7kt-1Y-n9wyvQsFu9nkBuUUGIWGNg04a0wDNkqWtYooqPl20xzkqC3SlZDE6wJwNGAF8llE1Men5_NDXaA.jpg",
         "page_kind": "bot",
         "not_bot": false,
         "dead_streak": 0,
         "error_msg": null,
-        "checked_at": "2026-11-30T13:21:18.267676+00:00",
-        "last_ok_at": "2026-11-30T13:21:18.267676+00:00"
+        "checked_at": "2026-12-07T13:03:33.612408+00:00",
+        "last_ok_at": "2026-12-07T13:03:33.612408+00:00"
       },
       "tags": [
         "群管",
@@ -112,20 +112,20 @@
       "fetch": {
         "status": "ok",
         "http_code": 200,
-        "fetched_at": "2026-11-30T13:21:18.682076+00:00",
+        "fetched_at": "2026-12-07T13:03:33.907876+00:00",
         "title": "RSS屋",
         "description": "更多精彩\nhttps://t.me/aheatwave",
         "extra_raw": null,
         "monthly_users": null,
         "type": "bot",
         "is_verified": false,
-        "photo_url": "https://cdn5.telesco.pe/file/IZUrUVOuoZEKyANFuWhdhxy6HPvLy3Y6-ZzJbH0-wyCjmPTHmQFaH3bYAzI9L6ZTg9Qvh8kMhK3JxieGg-IEino52J5gDDFOhU40nDFoqMbkK1TGk-ihanCedO4ty0bGyFkts9bbHsXEKv7g7Ton8raVwv2uZbUfjJYvOYtb49ZCaHD-G4F4yJ09Ki31u-FBfjrmp7DpK3gnxcrM2YONxAXD3gNHLq32aogLx3Zzy-YpMagEJ1KJOhXAsXHUEHDL0NC7EwiT3WKrcqgBkQKnm548osGHPL9ebH4pv84DQEj-DmvnpnaPCVsOdqTVdXI_9ngb2_AEmdC92Y5gATqO2Q.jpg",
+        "photo_url": "https://cdn5.telesco.pe/file/tCKClCKNH_Duq2XqYSEiULUmUb_EpnJLGW_Cy0NB197vBBQsoxYScDjzhKnnPttg2bpt9g7obWnPwExvv7k2S_E6Wlmb0zMuta5-MATUfSKnKlBSdC6RyAnyiTY1HCxR6v_vnQk2IlhOmLbejsGk2q0BCuE9xDeUCiBVC9mtBG9mwIbal3lgD4ez1Comh3pImQ58RuoWWec58WD9fs99Nj2CW-PsW5KUWphzyzRCIRWKAMm8mfdwZO2O0xN0hU6u0TSRK9TP-_AbuquWwTqH_6aW05N9qz5rY6BcRIRu4hLEuq27OpbPzQkrnxYreHO-zE8oibFC3w3HpY3BZRPqDA.jpg",
         "page_kind": "bot",
         "not_bot": false,
         "dead_streak": 0,
         "error_msg": null,
-        "checked_at": "2026-11-30T13:21:20.683080+00:00",
-        "last_ok_at": "2026-11-30T13:21:20.683080+00:00"
+        "checked_at": "2026-12-07T13:03:35.908896+00:00",
+        "last_ok_at": "2026-12-07T13:03:35.908896+00:00"
       },
       "tags": [
         "RSS",
@@ -145,20 +145,20 @@
       "fetch": {
         "status": "ok",
         "http_code": 200,
-        "fetched_at": "2026-11-30T13:21:21.105528+00:00",
+        "fetched_at": "2026-12-07T13:03:36.203375+00:00",
         "title": "多平台解析下载机器人",
         "description": "支持Twitter / X、Instagram、YouTube、Facebook、Threads、Bilibili、抖音 / TikTok、微博、小红书、贴吧、微信公众号、快手、酷安、皮皮虾、最右、小黑盒",
         "extra_raw": null,
         "monthly_users": null,
         "type": "bot",
         "is_verified": false,
-        "photo_url": "https://cdn1.telesco.pe/file/SxAkzStBNfP6IHf31a3TmelsMIRzarOiETKgUgAwvm6HH-BX34S3v9tb7ID9_ivII5TvCCzWVYlroFOWP0acqnSiv-oO4tF29VmwmTUww0UxkvxDwkxLVNl7g5A_2JAAmV7BCeM1eo7xOZ8q_GCc0LMNC7iF-Rm-DGC3YovhQoC6iNeyhVHS_lw6b_b1Ox3kCM6dB1n2vyCFvanGhcz1H_wco6SuXwcntgtBq2T7xPUQC823BjKMIs4bFbQ5TNgPGyrf01a406aZvBm090ulX7vceJoBGhVUuU4787Yzu98Qeh78gUlZ5mBBcYqS8Z8K-bLmmb44NFco8HGFnsoBDA.jpg",
+        "photo_url": "https://cdn1.telesco.pe/file/niisFsdMHMSl8ag8PKOXY_MKQo_kbvd4WpKGfoDqmugs4eTx0htRMCPA4U64vq9S3Q36Bxhb1L419_Xi3RCzdYF73dzxV57scwQls5yOrO8wmnCfo6MitFF50r3WwZxkJEjsAS-6F2HZr7qojH0_0wbi0aiLgHcouyi4bmnysYaWe1DX-SMsTbhrjVSHIJxYi7Qr6-uP46KtgKWniRSDnVl0ETTjQieUpD74GXyWMHKRHFahuVfYWcKo6rsMZVWtk4Roc6OcFiZpufnJ2erdYxtDIHjIz5Dbsk1I9VfRPhGtDKXptmcm_8Sft92BDtJAN5Y1fdrRmgGW2qNfR869wQ.jpg",
         "page_kind": "bot",
         "not_bot": false,
         "dead_streak": 0,
         "error_msg": null,
-        "checked_at": "2026-11-30T13:21:23.106557+00:00",
-        "last_ok_at": "2026-11-30T13:21:23.106557+00:00"
+        "checked_at": "2026-12-07T13:03:38.204392+00:00",
+        "last_ok_at": "2026-12-07T13:03:38.204392+00:00"
       },
       "tags": [
         "下载",
@@ -186,20 +186,20 @@
       "fetch": {
         "status": "ok",
         "http_code": 200,
-        "fetched_at": "2026-11-30T13:21:23.527642+00:00",
+        "fetched_at": "2026-12-07T13:03:38.503081+00:00",
         "title": "DK资源搜索",
         "description": null,
         "extra_raw": null,
         "monthly_users": null,
         "type": "bot",
         "is_verified": false,
-        "photo_url": "https://cdn1.telesco.pe/file/vZCiWeQeBDGkiKIatmcg9UQuMJ0AwjEWJMajF9nW3H5JJ6I8yMYie39H2e-aIOGB7udcnir3rdZtnbG0ns-dMWMWt7hdBPmXX6r1aJCP3H9nNXlVS6WjyDycbf-AG68FOYdpkETzPMaeFtqBWjJZ6r0AACvRgNPc_qztUy1KEJV3gw-kcoYQ56npeONSleXt3TvmwkmvyoqDrzyW-b3DzAexFbv3RNeqfgiFvkMn_tMbBYjS5i_aUGwf9bqNSnBF1bO6BG-qrBb09XZHzI9GCvTU6dBB-eirsJc7V50sTLOsGSarMbxIUlhtqhTQYW_m3WOL43WxtRgx9m9ehE2Tfw.jpg",
+        "photo_url": "https://cdn1.telesco.pe/file/QH6Dvzs8QnFMdPj6GUSYbbRoOWf9XVG1CbaGGTUeb9QpZ5IwWFIH3W-HfG79TdlPGBluMrtqGyzjr9NvhcZFmHV2sGexHf4FoGwPnwcOkDK3I540rxw214Wh-EUfSNOLsBCeRTIEl3CxZHmLAQtxjKBv5v156upp1fQdYggZFiGxArWqYhhvumImTtSNwKbGlVtUQ05_Mx7J_j3B2I_682zZNr5btjHU4pJEQcLJgHWl6ps0d3cPX-ChoOsOkdTJKz8UWr9OINTt8W9DRoeQFhPc_seE1DZSflEX6Ifl-5EAInAXLXaD-rr5DJiKXJrpxoBJHAxFS5H1iZVWhhlpRw.jpg",
         "page_kind": "bot",
         "not_bot": false,
         "dead_streak": 0,
         "error_msg": null,
-        "checked_at": "2026-11-30T13:21:25.528635+00:00",
-        "last_ok_at": "2026-11-30T13:21:25.528635+00:00"
+        "checked_at": "2026-12-07T13:03:40.504192+00:00",
+        "last_ok_at": "2026-12-07T13:03:40.504192+00:00"
       }
     },
     {
@@ -215,20 +215,20 @@
       "fetch": {
         "status": "ok",
         "http_code": 200,
-        "fetched_at": "2026-11-30T13:21:28.319691+00:00",
+        "fetched_at": "2026-12-07T13:03:40.803469+00:00",
         "title": "SOSO搜搜",
         "description": "Telegram 中文搜索与群主增长平台。搜索群组、频道和内容，管理群聊与频道，并通过 AI 提升安全、运营与增长效率。",
-        "extra_raw": "1 129 595 monthly users",
-        "monthly_users": 1129595,
+        "extra_raw": "2 071 579 monthly users",
+        "monthly_users": 2071579,
         "type": "bot",
         "is_verified": false,
-        "photo_url": "https://cdn5.telesco.pe/file/SBamN8wiC2xStKjUOrXV3voDcgJ2q7pL2YENFMiFj8MadHvauDtAtnMz0z81LKlTvATOKxWy0W29emydFDdjUuPnCu9FVBLwYTN5YxXK4Y7XJVeLlacibskyXkrQvUl2xK004pYYqueP2VFuEyVA7N_x-QcAYFwZ1u3SfddK__rZLfCZh0arftcTK2IXMYNfNYEKtZ9n19mhpwTMb7sf1LQIO4hZq1OTit8lMOojYStIe9306yc_--3TmWYd0rDd2qiF1-bU7i09gQpinmMfCTDqrTOsQysdMUFgDRHZ2yGldHFqstJ7JH9i9SaYteq2tPuzJYYN-62Ckr0OkLLqKA.jpg",
+        "photo_url": "https://cdn5.telesco.pe/file/I4OA1kzwTDJPxbyPyK4E4YDdvUJhKKDRJ7wupflhRqWXoZEPuLH0cn7PQD7i1PQwPfa8lCRtPhURFoELbHvpiMX3vVlQlUtWxD8U66HTPCeTmTaBK8RLFk7SCR7MlK7yRwM_WWbPe3elUZNcd3mAGhxn1Um3Ma5iDhEENVARQUuB8U_vLdWHspF0-4h2tOS2zneffApKHMc0g_RHPPvWWNW1R3eQiG8xabmWqg8nJeWGyp4_Rm1YRBnhij-o0D3hW-VGjrIhm1WDWewEpki6KwNukFuCJoqGfKMIxoghCk-fDNixHatbnJ54zBjJ2_SiuhRy8870q_LwYIQoN_CbSg.jpg",
         "page_kind": "bot",
         "not_bot": false,
         "dead_streak": 0,
         "error_msg": null,
-        "checked_at": "2026-11-30T13:21:30.320665+00:00",
-        "last_ok_at": "2026-11-30T13:21:30.320665+00:00"
+        "checked_at": "2026-12-07T13:03:42.804409+00:00",
+        "last_ok_at": "2026-12-07T13:03:42.804409+00:00"
       },
       "tags": [
         "搜索",
@@ -248,20 +248,20 @@
       "fetch": {
         "status": "ok",
         "http_code": 200,
-        "fetched_at": "2026-11-30T13:21:31.282035+00:00",
+        "fetched_at": "2026-12-07T13:03:43.106904+00:00",
         "title": "一起搜电影",
         "description": "TG必备影视搜索神器，找到您喜欢的电影、电视剧！欢迎将 @SOTV 添加到您的群组。",
-        "extra_raw": "58 151 monthly users",
-        "monthly_users": 58151,
+        "extra_raw": "74 308 monthly users",
+        "monthly_users": 74308,
         "type": "bot",
         "is_verified": false,
-        "photo_url": "https://cdn5.telesco.pe/file/q7yLLNeuyt9LfI9Ka3vzaody3XUgNu4jsP16pHS7VxkBHHvcoNvfTpblcPLGaPM4flk3Xb-pe9ma0Ws_1GmxTEyGVY6C3NJIAV6UzrU_DdOiPPeVt2xeoo0OdtpjCr9EBBmDbAIiwkAE5VWa8wLPlmo1N5UuCDS_1K-yXxUh9ifDe3J6it1n0jg7e28sneK4BwX7us4zqv108epEj3tnsvPI8rO4pMcb7aA-Dcbj6nGAqHb8zBzdCRtbCvWnHD6qHX3C2VKxs6FIJwdk8Fbqc2Zp-f6c9P1zNaVDTv3v9I3sjeGF7Zp3xGcvb17sCmfYploSyiPzPn_Iq7P3hrxmcg.jpg",
+        "photo_url": "https://cdn5.telesco.pe/file/qokFrzpiMr7Ys-SK53Pvl4cyjGUN4X7NGO610E3uJQ-aDCbVcQEft4Tw0astnkcngwAUzN1IOlAGh6qEugI8Cq3BDEdwGlfapbPj0CcV_x_55j2z0fwN1i59qqsLVRHYBM9IKLzymkfWNFDzVzvniJcV5UCavaEMlciVe0Dq_aoLeqXm0kpzkXPbSz8qO-RIw5ATWHlkkUNUcrkaJ-IAkcxsBol8RD0AxU_9jejCLs59ZN2MeraCRUxnaNr89Bt9_Inqd_8hd33_BE_uDjwMBnQp5OymKWLzzaT4oPel90W-wZxBbCm8juzSKAevmd_GTb9M5Zgrk90l9Kc6zjf5MQ.jpg",
         "page_kind": "bot",
         "not_bot": false,
         "dead_streak": 0,
         "error_msg": null,
-        "checked_at": "2026-11-30T13:21:33.283070+00:00",
-        "last_ok_at": "2026-11-30T13:21:33.283070+00:00"
+        "checked_at": "2026-12-07T13:03:45.108035+00:00",
+        "last_ok_at": "2026-12-07T13:03:45.108035+00:00"
       },
       "tags": [
         "搜索"
@@ -279,20 +279,20 @@
       "fetch": {
         "status": "ok",
         "http_code": 200,
-        "fetched_at": "2026-11-30T13:21:33.707791+00:00",
+        "fetched_at": "2026-12-07T13:03:45.406981+00:00",
         "title": "阿里云盘搜索机器人🤖️",
         "description": "关于我\n\n我是阿里云盘资源搜索机器人 汇聚全网最全资源\n\n如何使用我\n\n1、可以添加本机器人到任何群组 然后在群组里发送#+资源名称即可 例如 #人民的名义\n2、可以私聊机器人 直接发送资源名称即可\n3、更多精彩好玩的东西 正在开发中",
         "extra_raw": null,
         "monthly_users": null,
         "type": "bot",
         "is_verified": false,
-        "photo_url": "https://cdn5.telesco.pe/file/AB1l4pqdwxrqQPlTBKx1D95sBVvM5hLu0jM9IT1FJVFUHMQ6dGjtQLCrjeYxoCHaFxW27TrB0SCfLZLDdLteeUieDOpIAoqjtvG51U1ueOBDbATjbvaSi6on0nk22DY2JzZQwbBB_Ktmg_HrRdskzMEBPAfA3zx-nPHuFFgsFpL6TJeObLsOZExfjzxvB3JgLFClQ_dGQrMMyvUTwjXKZ-nT2kAb3UGSv-jZs-osKLaH5_pOllvOmXyZr7dEw2_NFqRwk0Rp0zTxjQvkrnaqVcggOrZ899ebP6b3470iO4GtU3vESWI1X4FpnAevT1L1YlfGzVGvDcs-WA8GOqSWkw.jpg",
+        "photo_url": "https://cdn5.telesco.pe/file/IZtvElTmrN2n_efH_4m1vKcytG5KGZEHwhDo_xSRQ3ahnvYAg0iPQL7f_owJ4rza6f4SPIXB9tJ22X3X63KBAPHtYmT4BGd0W6hw-f0azRwCg1DIpn_Tvdl-57WvWFJmWWWeQqpRNWM8RnROeol0Gwy8_UGQxcKnzi0QJFNfExswSdMN0gwcJoAWw7Mb6ccs_7-_uQIYmVblLEYnyMMaTGbmaSNeqy8KaId7ZzYCad-xwk9QkcMOX4oMUNAQ4j5jnplhKyR5e1nETIwzwhPj9wRFMxVC-jXbLv3FFDsl0HyenceGb4csCW07q8yOaTx-SSYUbaS0Gt5n7piQ8dzR_Q.jpg",
         "page_kind": "bot",
         "not_bot": false,
         "dead_streak": 0,
         "error_msg": null,
-        "checked_at": "2026-11-30T13:21:35.708810+00:00",
-        "last_ok_at": "2026-11-30T13:21:35.708810+00:00"
+        "checked_at": "2026-12-07T13:03:47.408080+00:00",
+        "last_ok_at": "2026-12-07T13:03:47.408080+00:00"
       },
       "tags": [
         "搜索"
@@ -310,20 +310,20 @@
       "fetch": {
         "status": "ok",
         "http_code": 200,
-        "fetched_at": "2026-11-30T13:21:36.128471+00:00",
+        "fetched_at": "2026-12-07T13:03:47.708376+00:00",
         "title": "阿里云盘资源 Bot",
         "description": "集投稿、搜索、收藏、关注、分享和导出于一身，做 Telegram 上更全能的阿里云盘资源机器人 ~\n请关注更新消息和使用帮助频道: @YunPanHelp\n频道: @NewAliPan\nSince 2021 with ❤️",
         "extra_raw": null,
         "monthly_users": null,
         "type": "bot",
         "is_verified": false,
-        "photo_url": "https://cdn5.telesco.pe/file/VO0HNSviYfVQSJ8UY-cnv_pLSgFqK2NZ_q9WuN9QMAlRR4dcbABWv6SpLpli_qxyiKLgZKC1AavdhDjIqruLw8YcigDkJVZU9CnBhImAmVeUmhrDg2yYvKx_CNpUGyUmWSEkYOPtAqt6OwPLWOE1kC9qlQmhP1yigb0RO-1fcYxMBt0xopXaJbXYJV6r-9dVkxEJTGGg53H7UWJxcegXoPEWX5vo5XLT0Swr789Utp23H_jMRPPyjf43ocu3ONoaatm_4sHvFKpcW4l5uqYXF3rd5cJR6tUXQFRd2GkL4y6tEqWiEQpJuAcaVcw24VYu8fjoQ-d_86pu2Qh6KVQz0Q.jpg",
+        "photo_url": "https://cdn5.telesco.pe/file/ho3ZnXKU0fZs5ShCwY6Co9CZkVlUZ4WBjiChyP1YShMc6KZJDzhon9igCpW8SNO9m897KhI2D2IsjD62HMkDfJajGKmUtnHe1zsWM5pkZaQ5cu4X2rHEYNnVZ0zsQyKm8zpODmg6ysH23Qtxr8xnnXbajsk-tSPJMeI0G1z25OCutSeJiKQ9bJxyc_qyCwceDRdSwFHHWetV6XuQ4N_MJi0IiWIOaJim3XinP4e2XRpEg0Zc_js8WtaWg3R4IEbUyEeDNdHA632USh02fz2Kkgv4JZOfHZ0utHcRnI8F5kZINLOqmeHF5zzInaOCCPk_PBRIZA4jWFcb2lQsEOcbew.jpg",
         "page_kind": "bot",
         "not_bot": false,
         "dead_streak": 0,
         "error_msg": null,
-        "checked_at": "2026-11-30T13:21:38.129473+00:00",
-        "last_ok_at": "2026-11-30T13:21:38.129473+00:00"
+        "checked_at": "2026-12-07T13:03:49.709342+00:00",
+        "last_ok_at": "2026-12-07T13:03:49.709342+00:00"
       },
       "tags": [
         "搜索"
@@ -341,20 +341,20 @@
       "fetch": {
         "status": "ok",
         "http_code": 200,
-        "fetched_at": "2026-11-30T13:21:38.682837+00:00",
+        "fetched_at": "2026-12-07T13:03:50.097919+00:00",
         "title": "Video Search for YouTube",
         "description": "This bot can help you find and share YouTube videos.\n\nBy using this Bot you agree with YouTube Terms of Service.",
-        "extra_raw": "231 060 monthly users",
-        "monthly_users": 231060,
+        "extra_raw": "225 768 monthly users",
+        "monthly_users": 225768,
         "type": "bot",
         "is_verified": false,
-        "photo_url": "https://cdn1.telesco.pe/file/v84QwbdFSNDuinA-9PxJS8XC1q0YB4fbO0nAWC7r8q2NnijgwL7umPaUnrE85aBz8NJrTGg_EIOqaeMcpbvi68OfZpGuhpE_9nABgCwVmNkJX1dZohcwBrkxUwQ4k1-oeb18d1qWWlpSOWeOsLUdwIu82zhQyFYaeLWPjfh5PUb3oMKEA6hwdFGMUY9w_dJSUk9VWLP0Nnd73O5waisoC7P1h9qIBeRwjcQbIel6TnQBtPMClYYmCDioKtjhRrgkpscjJMZpvbsZA0h3fskvJYMITjbeiFaiXjRC5pVJNqLJrHUfHaa9Vj_EyyLVZnjw0F5hEgDn1cNtpqbkaSTHdA.jpg",
+        "photo_url": "https://cdn1.telesco.pe/file/ljbL3iUVpZDmaSKNSERiEasZH37OqvR_PqHipA-snniKzLDFIK9LOvtr-K_P5k4X9kn9RF-FPPucryznVkRlcqtIkUiCRdYnacRSXmNjsvTuaSd9qrdqq5hlZUjdrY46xjKuXtOTO4zvs_8m0EW8eUmZ5XlG82kxwrhVbF_ItG9g__agkIBrsfD4huxZaGX3qKzTf63CwEmEm3pxn7u_ye1fRaoDH348CjQutQ2H41UAIFayv9bySQRWcf0NysK-CzV3XiegsF2n0ot-1j1Ja4_0J-5yxaDyZNSyIZhPdKMBGppgs5IuPynjhMmZcscZSPlcDLRNhX1qFTRfol4-jQ.jpg",
         "page_kind": "bot",
         "not_bot": false,
         "dead_streak": 0,
         "error_msg": null,
-        "checked_at": "2026-11-30T13:21:40.683851+00:00",
-        "last_ok_at": "2026-11-30T13:21:40.683851+00:00"
+        "checked_at": "2026-12-07T13:03:52.099019+00:00",
+        "last_ok_at": "2026-12-07T13:03:52.099019+00:00"
       },
       "tags": [
         "搜索",
@@ -373,20 +373,20 @@
       "fetch": {
         "status": "ok",
         "http_code": 200,
-        "fetched_at": "2026-11-30T13:21:41.299073+00:00",
+        "fetched_at": "2026-12-07T13:03:52.392430+00:00",
         "title": "入群验证机器人",
         "description": "Source: https://github.com/fossifer/Telegram-CAPTCHA-bot",
-        "extra_raw": "11 948 monthly users",
-        "monthly_users": 11948,
+        "extra_raw": "12 445 monthly users",
+        "monthly_users": 12445,
         "type": "bot",
         "is_verified": false,
-        "photo_url": "https://cdn5.telesco.pe/file/XzKDWIABrSmLQXvb--8Dc8CHFcTwM5QINoSoq_pzbwctvFyVS3g5kjNY7ZT4BHXI5zWb5em2wZCErt6iBMSYXR1Y9B1XWh-vy2LB7Ryq-W5mJVR9kDIn_5QdECAc8lM_guEvkjyv3hAeqEw7h8QQpVAsRcj9xjBwng9UZYlIjaUS8MC1efs-W9cMbXdUbRv7UgEf6Nig8H1cMuRW8kG6cV_4r0APX876pKNmkPlBbeNnnOCo6UBp00gHjXvgqigYasQzlRqxkrNXdBelSBb7l_CUBdZuiQEQV7fXbau4XXPtirrDwCDyzihKvVcl5krchmxVJMdXUiuPuaM7yK-U_A.jpg",
+        "photo_url": "https://cdn5.telesco.pe/file/hHFXRcENYAn2Df18is3uPO56dtXu7KyB35r7AVzzekfrdeQylp9ajGmBmy-0OBi90JBGJQR8Vi9s86nx0UzjdT853oDkXPMoiU-cn2jbnkkZIZMexwqMP5kXGk5FzupXFKZ7ddTn9WMzQgy8ydoDa-ucbkt7bdJ13ekmZEp-QKe1U3us_-ldgunF9XVhdVpJjunwZ_SBQCVR-mnsujtDuyJbBVMBOn5wBJFqr13_RKdGYp61whWt67P7qNnxSp1Mga2pxK4tteI6OtSmglS4aajmABWVVTUnBt41i8IdlxtSNHlYuB9H3pCQ_LszatZ7kP9RGBoEVVqK9iucYIb9sA.jpg",
         "page_kind": "bot",
         "not_bot": false,
         "dead_streak": 0,
         "error_msg": null,
-        "checked_at": "2026-11-30T13:21:43.300072+00:00",
-        "last_ok_at": "2026-11-30T13:21:43.300072+00:00"
+        "checked_at": "2026-12-07T13:03:54.393517+00:00",
+        "last_ok_at": "2026-12-07T13:03:54.393517+00:00"
       },
       "tags": [
         "群管",
@@ -418,8 +418,8 @@
         "not_bot": false,
         "dead_streak": 0,
         "error_msg": null,
-        "checked_at": "2026-11-30T13:21:45.895788+00:00",
-        "last_ok_at": "2026-11-30T13:21:45.895788+00:00"
+        "checked_at": "2026-12-07T13:03:56.687500+00:00",
+        "last_ok_at": "2026-12-07T13:03:56.687500+00:00"
       },
       "tags": [
         "群管",
@@ -439,20 +439,20 @@
       "fetch": {
         "status": "ok",
         "http_code": 200,
-        "fetched_at": "2026-11-30T13:21:46.675522+00:00",
+        "fetched_at": "2026-12-07T13:03:56.984423+00:00",
         "title": "Policr",
         "description": "请使用 @policr_mini_bot 详细原因请关注更新频道。\n\n❤️. 官网: policr.telestd.me\n❤️. 源码: git.io/fjRu4\n更新日志: @policr_changelog",
         "extra_raw": null,
         "monthly_users": null,
         "type": "bot",
         "is_verified": false,
-        "photo_url": "https://cdn5.telesco.pe/file/GUyuzGwGQ1YgfOIiJqUDw0u4SF_5MPAR3pk1iVefWSIQNgQy9rMsJFivsqB31pRbj92zaAWhFa95BNYPdg9UjL65Qn3jrmv0p1kwZVULxEaRSed3JtBX1VA0U9BUSVEOa0JiSPUpmqMQYnwSLGUUUT8wYd2NExEXZHeLRkjcNxJ-9lp7XuhRLUcM4XonG3CVIjPHrQBCZVUiEk-EnAIJUlUUT-CkTeuEONB83sweRigpQrjgi2HjU1aMjyKSKXjLB1UPsPu2cltiGbSCXqGRSsWX5RQQV6LymXs-UUuamUAu2_Dzk-U_sU8ksmQdHCXh62-uku35oBaXhsoomp-Pww.jpg",
+        "photo_url": "https://cdn5.telesco.pe/file/sWRKqjS4D0LVqQDZpMj8cjj0Lg3TIN7OZP2OjdeNmEisQ0BdF8Wqg3vBO4XnjFEyP9cl7Mcs-HXGhSSG_2-fbRtySvenPHRQFxClD-gW6eGLWRZq-rPhiCqXLY_tAwopiIIGawUZk-1VdYjYXVF5T60S661C8oNHM7urC5Ka8BghSigL9jTU0BumvgedVExsom1dc_KE3sURlNHX6JYpbwvS4ZVtWfjpgf0MvYTdYTjH5Ntyav2rnhoXTeMn6Ny8gvjz_EKt5z6wp6ELHhs4_rJ2EgSL8b9qyZPrS8aFDWTEsgWXEs0gV5P_4rMjvq-5hxwNfWjnIWVOkUHdOkijHA.jpg",
         "page_kind": "bot",
         "not_bot": false,
         "dead_streak": 0,
         "error_msg": null,
-        "checked_at": "2026-11-30T13:21:48.676534+00:00",
-        "last_ok_at": "2026-11-30T13:21:48.676534+00:00"
+        "checked_at": "2026-12-07T13:03:58.985457+00:00",
+        "last_ok_at": "2026-12-07T13:03:58.985457+00:00"
       },
       "tags": [
         "群管",
@@ -472,20 +472,20 @@
       "fetch": {
         "status": "ok",
         "http_code": 200,
-        "fetched_at": "2026-11-30T13:21:49.118347+00:00",
+        "fetched_at": "2026-12-07T13:03:59.295190+00:00",
         "title": "Shieldy",
         "description": "Shieldy fights Telegram spam. By using, you agree to Terms of Use bit.ly/4tpqkp4 &amp; Privacy Policy bit.ly/46t9zQ2",
-        "extra_raw": "224 546 monthly users",
-        "monthly_users": 224546,
+        "extra_raw": "233 229 monthly users",
+        "monthly_users": 233229,
         "type": "bot",
         "is_verified": false,
-        "photo_url": "https://cdn1.telesco.pe/file/CrEehdNz1Fqw30eFJbyPpvFc2TdCMoZFXo2Bn6GPSfbakGYwN9-TYOvGf9hEO6cCorBnZWuJWEOWv1tMxt_Tx75NGij-jg9gWBPThLXCf8VBMLS3_irQ3fG6kjabNzeOvyu95ig-7BsRbfgRqvv10b5TegKYeBRgjKwcxC3SpXKhjo4_qwpdefs_V8cVBlM7Jy6GAcK4Q8YLHrydl9QAMtENoPdrdyl_cGyxnNQ7yX0p7yihF8OhP_7GUcl3HQiRWqXZYWfEQp6L3uJH2f5TwXYg8OV9_U4kRohf0dHwBQVuMvQ9swcUerzHarVNONgOIIUUjiDNgUqYu1P_j_NFKA.jpg",
+        "photo_url": "https://cdn1.telesco.pe/file/QsF33M8YhYtzj6BiqoUEnuOsILyzjjJLCwR07h83Eo4fo9EkqOZ6BYdc6Ir5RqiKN-_pT32rQKU-6SH08yy5Cv8e68XTIP04t_mV04EkewzQorSDV-Ohv6TQ70RuJdlxv5xtHTVm5jB5WYorThZDTKeViyFeIhYCnX_7c7WdQXkoRZwkbpjPEZsQrSEZu8L6cJdBUuW2_GqCJYKEO_DSIrRTjn6hu53Vbje34_pGH7nSEanKPa0h_SR-egJte24jzkks203cC3EfoEIrqhaLBiSaBklUzzWYDxq2bTuF5DLvP2roSLNBNSLlFzAux7uzmtfHFN9f_AsBxFy8lumzag.jpg",
         "page_kind": "bot",
         "not_bot": false,
         "dead_streak": 0,
         "error_msg": null,
-        "checked_at": "2026-11-30T13:21:51.119305+00:00",
-        "last_ok_at": "2026-11-30T13:21:51.119305+00:00"
+        "checked_at": "2026-12-07T13:04:01.296273+00:00",
+        "last_ok_at": "2026-12-07T13:04:01.296273+00:00"
       },
       "tags": [
         "群管",
@@ -505,20 +505,20 @@
       "fetch": {
         "status": "ok",
         "http_code": 200,
-        "fetched_at": "2026-11-30T13:21:51.530457+00:00",
+        "fetched_at": "2026-12-07T13:04:01.589889+00:00",
         "title": "大掌门",
         "description": "欢迎消息，消息自毁，进群验证 - 峰哥出品\n本机器人的代码开源\n欢迎小伙伴们提交 pull request\nhttps://github.com/fengnz/fengdoorbot",
         "extra_raw": null,
         "monthly_users": null,
         "type": "bot",
         "is_verified": false,
-        "photo_url": "https://cdn1.telesco.pe/file/DEPKrq7i8cQIKO6IRIzuSZA8VGOEvAH-7NZ_56jq0rS9FdH-cO_yipRsYDhZjQ6rNkJqT6GT3Rg8CpH5NAQXWt7i-bgwlxzrzKqJhTUZb0glwsjXzpiTAlN8QxT1XYvAVIjvFKkeUgkApJVuLziVWdfxl1E0My8iu4gdl7q9AvJM4q3oFJV_QplboeP3KfeNgxGTHBZAcMph70K8TiR-Tbqk4-6e3dY_L8eZfjCvuFcp5rVNPdGbuHSQudcSqDmOfme0TDreKUpWBfquP3BEMTC3NhRfCUrQtK6JOuA66oSEPxfvAc20E94utYkcZkmnGrN6FQ0dPDkOPvDleL-yZA.jpg",
+        "photo_url": "https://cdn1.telesco.pe/file/RRcP1FXrHlVze2HnBxSbTMEdH4zEgtbUM7V0fgIlv-NNr0ZJ3lTB0vNVlsfYZjL6jCsgm4pqTv6HxfrAQ301azl6e507yRcN-biie9kvIHjwIJYy-azWZfkeBcCSsphXATUKa6V-vnHmDi6q6352R2m2oAf6ganQmy0A1dUX0MUTzjCNEG8jFfWASeAcQKB5FUYcCd8sj2mbQJabCjgykD_5K_E9BL-2SbXanvBedVUoIZvUP7KPTKtAuQ8sJxf5fc390pl-cWPDnYYG7Oe0rM37qeVx9s-gGUsx7bRxfJIXdWjS4dKDei2N99q8pPJfgUyLSwDpdvhn5dCjfZRNjg.jpg",
         "page_kind": "bot",
         "not_bot": false,
         "dead_streak": 0,
         "error_msg": null,
-        "checked_at": "2026-11-30T13:21:53.531482+00:00",
-        "last_ok_at": "2026-11-30T13:21:53.531482+00:00"
+        "checked_at": "2026-12-07T13:04:03.590976+00:00",
+        "last_ok_at": "2026-12-07T13:04:03.590976+00:00"
       },
       "tags": [
         "群管",
@@ -550,8 +550,8 @@
         "not_bot": false,
         "dead_streak": 0,
         "error_msg": null,
-        "checked_at": "2026-11-30T13:21:55.949404+00:00",
-        "last_ok_at": "2026-11-30T13:21:55.949404+00:00"
+        "checked_at": "2026-12-07T13:04:05.883821+00:00",
+        "last_ok_at": "2026-12-07T13:04:05.883821+00:00"
       },
       "tags": [
         "群管",
@@ -571,20 +571,20 @@
       "fetch": {
         "status": "ok",
         "http_code": 200,
-        "fetched_at": "2026-11-30T13:21:56.371663+00:00",
+        "fetched_at": "2026-12-07T13:04:06.197045+00:00",
         "title": "广告终结者_Bot",
         "description": "广告终结者交流群：t.me/caoguanggao",
         "extra_raw": null,
         "monthly_users": null,
         "type": "bot",
         "is_verified": false,
-        "photo_url": "https://cdn1.telesco.pe/file/GY0VpqYF9CJumFccKcnq_IkWVGACeqzEuxwJ3ChB5UQNFL_wn5iUFYJYE7nG18Gk2K8pVS_IJTbj9fmApngIsK11DmbgEa7IHKPqC_9OjUu6dA8R5B4bLTPaOkewV7MBz_dTaUn4dcrC-_p3uCTIf6rsJ6xAlBL9_ugBvtM01XXhR_X1pB7fmhO47xZHlLcMgbZ2AOiJqi2GBSqJaAON32R53lUmrPmLWJKr9ME3_q9tfhUOyxBkHCrrGakNS3umgUWOgx1oJoynKLAJqwcB2470PFr4ZJHMvQzZ6vCfe-87eA8lGKhRyTlU4QsPNvhXpsuJKMyBCTSJONGgBeABbw.jpg",
+        "photo_url": "https://cdn1.telesco.pe/file/D5RZx55lZCZgJbLlJglJ1jHGqqt1_g--U1rySX7V8am-N7_rRG-FOlEtBTtayPDVNKsKgguhnRiu_V4dxm6KWJhxk7N9uh-PiKQUtTktIWoBX48Iy5wkkvGxT6tl5vwB5AeELlEdk24JF6GbE58R7lwvPu4Qq8sW8gDr0QCKv6-5YveAAfIQvTYgsByBeKYGLkhFkjXbKS6jzb5NYuaAZjgFnnC8eHSImk4-4ajNTBF3yzvA8CQsKUayJfkIiklGmyTqzNZj5KesAscl-jgV6Ka85JJ4LOZ3pOjoy_9gjSxkxuR8eysKymSJOqSe_PxPVu3qTxS3C4j91r-BdftsQQ.jpg",
         "page_kind": "bot",
         "not_bot": false,
         "dead_streak": 0,
         "error_msg": null,
-        "checked_at": "2026-11-30T13:21:58.372639+00:00",
-        "last_ok_at": "2026-11-30T13:21:58.372639+00:00"
+        "checked_at": "2026-12-07T13:04:08.198118+00:00",
+        "last_ok_at": "2026-12-07T13:04:08.198118+00:00"
       },
       "tags": [
         "群管",
@@ -604,20 +604,20 @@
       "fetch": {
         "status": "ok",
         "http_code": 200,
-        "fetched_at": "2026-11-30T13:21:58.784519+00:00",
+        "fetched_at": "2026-12-07T13:04:08.491164+00:00",
         "title": "AntiHyperlinkBot",
         "description": "Removes messages which contain hyperlinks (URLs, Text Links).\nMore ad-free bots @GroupOwnerBots.",
         "extra_raw": null,
         "monthly_users": null,
         "type": "bot",
         "is_verified": false,
-        "photo_url": "https://cdn4.telesco.pe/file/W1Cf3CEyTfRLdDTpMpiHpFXxTUbbzGQjJ3zehZsR-4lv3bySTauLZwipac3eYoS9GQ5UGV_z87WtjChlUjV-sVY_43X_Jlt2g2gcXlu8B2kOH2eJLTt5NFIb8rF4KgUEUM2k6vpEyVNYbhrjhx2Jq_kGgKxg0T_XsWw9w-3xW0He1i-MMjDH6EiahBs03_ICCmvgcL6gIGLTI3ahfsVDdwKJ8khyD6XNdLfdUSdgfcQE9JCaUJRnlNi4jNw297-cVG9qRTSmM9TnuLUEyV2LzV7tq2gSe1I5vZjSxmJCN88fydAioMh2k-Ch9hvtwg3jbiXmpFshMxe2x4XB_vgHcQ.jpg",
+        "photo_url": "https://cdn4.telesco.pe/file/ZYg9L0G8kJVjZmmvKov17eLURBWPxkPCK2nCE5ILSkyVYUfHSQj38vKMTJlEiDZvz79IVrGbvmm2MBCL5TjvuWNaddxs2Ly0cwbA1gfUtJ8OevFQ6pB2AXnGLpMsJ1A_U5UEJAPLsebqFb0Vbg4cuZfozR-jovrpNtg4q_0LoY3dTh5RsI6j_WJ4ihMMIayrPbn-H6LPSliROFmchvbKJjbOR0yQI8h-GuttRTHp6LDW0_8YUrW_jOxzvQMQ-VOMdF8g4jwOa7Wh1UcRJO5CHlYdSKGKAsxC3TvMONFkIATco0Rm0XsYUxPavC-uYiDyRpNSjjldkRprOc1b4YHsIQ.jpg",
         "page_kind": "bot",
         "not_bot": false,
         "dead_streak": 0,
         "error_msg": null,
-        "checked_at": "2026-11-30T13:22:00.785545+00:00",
-        "last_ok_at": "2026-11-30T13:22:00.785545+00:00"
+        "checked_at": "2026-12-07T13:04:10.492123+00:00",
+        "last_ok_at": "2026-12-07T13:04:10.492123+00:00"
       },
       "tags": [
         "群管",
@@ -637,20 +637,20 @@
       "fetch": {
         "status": "ok",
         "http_code": 200,
-        "fetched_at": "2026-11-30T13:22:01.196534+00:00",
+        "fetched_at": "2026-12-07T13:04:10.791314+00:00",
         "title": "Protectron",
         "description": "AI-powered security, anti-spam and analytics. Join thousands of groups with millions of members protectronbot.com",
-        "extra_raw": "85 834 monthly users",
-        "monthly_users": 85834,
+        "extra_raw": "83 696 monthly users",
+        "monthly_users": 83696,
         "type": "bot",
         "is_verified": false,
-        "photo_url": "https://cdn4.telesco.pe/file/ViXIwmAdLjVkyVHEydRT_pgiVKFRHXYIxjxR81EOjOJmaE9Vmhtu7xIYOSPJ-QDWfMHB4DHuoq00YEL9nU2VxdZrvNiAkZzvgjwKZdUI3NeTlO4IsZcgA9P2_BltL0QHQLDX5eKq25tSHy0D1fdjJ3zm3mmqgxVKhH6CamAK_D-jR7zgM0LdeySfEGbtyrSR3Lb7m5JZonT5TLlQk5BFOE2mz_xw2HcQzTmYYIGLRoZKerXexqtymRdSClnbJ3IgdCkCMGbVtsRarFotP6Deg-IycsMo_GrZvPw7iE7ODgcNcv_29b2ZIN3FPbgBlJK8IqnqYTZSM4r8wYd5DPIGMg.jpg",
+        "photo_url": "https://cdn4.telesco.pe/file/HLrc1H4xCKnMuTMTy79MO6QRVoF3JFNey3AXu4HCrU3d-EYAqlRtEoqpyarjLa2_dqHeGurXgGGP6TuBdmjMH7YucEZIfDxJqCh0rPR6iBDAJrI7WdG4D4iZWN9JMXlU7t899WpoX1gDTkvPAsKuzWDqsVN4ix5M_2iHZzyjiNGUXmvR-ED5X9zHXwOGRISluYRtUEGu3siYfuoNxQ86BP0kNUQwEQZfbfDuuZtydPEr20N04c-ibORIJ8wQbewzQfdTXUecs88i4jgMsYzQTeSX3Wab0XJ_WP0Jur2D6Tll0ko3o5-gKJ8lEEpkhr-GyfAsUSrffitVIEbtKoF5Yw.jpg",
         "page_kind": "bot",
         "not_bot": false,
         "dead_streak": 0,
         "error_msg": null,
-        "checked_at": "2026-11-30T13:22:03.197503+00:00",
-        "last_ok_at": "2026-11-30T13:22:03.197503+00:00"
+        "checked_at": "2026-12-07T13:04:12.792429+00:00",
+        "last_ok_at": "2026-12-07T13:04:12.792429+00:00"
       },
       "tags": [
         "群管",
@@ -670,20 +670,20 @@
       "fetch": {
         "status": "ok",
         "http_code": 200,
-        "fetched_at": "2026-11-30T13:22:03.613960+00:00",
+        "fetched_at": "2026-12-07T13:04:13.087284+00:00",
         "title": "Auto Restrict Bot [beta]",
         "description": "Auto restrict new members in group",
         "extra_raw": null,
         "monthly_users": null,
         "type": "bot",
         "is_verified": false,
-        "photo_url": "https://cdn5.telesco.pe/file/IHyr2u9q-GtsAga6spV0hUK7cpEkszmoG-gGNsF6FufGxWyMpQAwMtK1H-FWOC-6yEfB2REOEz2sujf7boefm6QoXg_szDD7QDzbjNTttLuUw_lCTBkOB-YGRLf9s-CT0QKF7cJ22N6dL4IseTmIJkUurMP62d3eGcwuXOVlC-MyiiAaIIlezBKplFfAN2dMVM5Hx1ukNmanuN9gk01d1qR6OgZn7rUV2ENhqZeHI3Wya_cD7XD0AGvHSWMq-RCqJpfsUGtK81PGuRRqCemlGQtO6u2KnPeO8850xqRsNVpanRhvNJnDhBPfHmHDQ6nRrt4vw817DLnPBYBREhkNlA.jpg",
+        "photo_url": "https://cdn5.telesco.pe/file/sUHO3COBFbow23FJryl1-_oCDtPlNnnQZMMb5RwnEqayJySgDAg_AU_5J1xU4ascXzroBb4vHZ3SVSpBcZT0yONo2i1IV_tquzqhwxURW0miSW7mJxeCWFtgV1suSgo-3KuzqBzsx3ngPWiDfOyFtkN3j6NOlo5JkLP7mnAqfHK9R110sL8VbQO_Cpa_FcX3j0-1M7BE5q9qdGs7YBSIqae4v3QfcMln1akl2lMk2KqfSuQqT55D-tY7ev1XBkfFS84_MmCfzKjFXAXymKWZu4B7r7xp5qo-GXFNnEMJaqR2uvI56okcJB2mC8t7TkKuOEqpON3cwWD_ZeOflbYKBA.jpg",
         "page_kind": "bot",
         "not_bot": false,
         "dead_streak": 0,
         "error_msg": null,
-        "checked_at": "2026-11-30T13:22:05.614976+00:00",
-        "last_ok_at": "2026-11-30T13:22:05.614976+00:00"
+        "checked_at": "2026-12-07T13:04:15.088296+00:00",
+        "last_ok_at": "2026-12-07T13:04:15.088296+00:00"
       },
       "tags": [
         "群管",
@@ -703,20 +703,20 @@
       "fetch": {
         "status": "ok",
         "http_code": 200,
-        "fetched_at": "2026-11-30T13:22:06.039710+00:00",
+        "fetched_at": "2026-12-07T13:04:15.382629+00:00",
         "title": "FreqRobot",
         "description": "Bot to manage chat groups.",
         "extra_raw": null,
         "monthly_users": null,
         "type": "bot",
         "is_verified": false,
-        "photo_url": "https://cdn4.telesco.pe/file/nAAYcB1wO5V7wuP_T3ghB_uMwiSJxgHzKTIUgqHyRyIGaf2VGuTrkn-KF19vkfZ84X5CSXlxCHsCOjcAjExnQJxgTn9fTjcRmP9IHhGfv99YDFIckNhrrzKaH8SMY0qWRG6s5yas2PPfHf06qA0KrH6zPMFOnD3mRDnTekMMBhF7sFR42DY-2Uq5TVX-Zht-RTqw-cz3hToNnIY7I2MqWh8BOA1ScWHqv31zHy08_cZuFflABiYAAQPAAbvkiV6mNBGUWoPi0Sgknwz9rZ8PqVOqpU3Ar89LNIIu85ME9Im2i4dkNv33RMooj5ZTJ6oc7wJdzFt_gWg5_49louEtug.jpg",
+        "photo_url": "https://cdn4.telesco.pe/file/HMNq2CIhHUFxvxWK3IB71Rz8oKslYwLd0CxpmkMZFkjjRf__2Ms8xmw5k-d9hX4GxVq1qPGX63ikLG-DEDXuf6eOXRAFh1F3BkuXImiSDQFKhqXQySMP2MVk5DjnMAdigPF6z5Uy5-qQvSBcQ7vKBQufb2HiE3Kz-5z2uRJ8W4YxWmY6Ct2McDMlW9tZD59liBbDC9pYcRu6IhAFAJVnwWvmVccHYD1ZEsSdackYCu7oWfCScldUSeXdKWOaZdI1z2DMStx8PYpr_SPmbWk7aRBeB5enzsGd3iztO5-i4AZ2voolELG86PLwI56vIRlETaPxDuWkftiHG5VzIdACVA.jpg",
         "page_kind": "bot",
         "not_bot": false,
         "dead_streak": 0,
         "error_msg": null,
-        "checked_at": "2026-11-30T13:22:08.040680+00:00",
-        "last_ok_at": "2026-11-30T13:22:08.040680+00:00"
+        "checked_at": "2026-12-07T13:04:17.383652+00:00",
+        "last_ok_at": "2026-12-07T13:04:17.383652+00:00"
       },
       "tags": [
         "群管",
@@ -736,20 +736,20 @@
       "fetch": {
         "status": "ok",
         "http_code": 200,
-        "fetched_at": "2026-11-30T13:22:08.451146+00:00",
+        "fetched_at": "2026-12-07T13:04:17.678376+00:00",
         "title": "统计秘书",
         "description": "本秘书做群中各种统计， 发言次数等",
         "extra_raw": null,
         "monthly_users": null,
         "type": "bot",
         "is_verified": false,
-        "photo_url": "https://cdn1.telesco.pe/file/uMKWb2XHSeqeqC3RiY3GD_L-0UBvKm4FfoKnlopWYsP1NxTqPTJ01YWdoZKf9CYWwsnrsQ6-2qetdlvAMy5OBIg9TSZ67LfjtvsS6XHDdOefK_5ot1sJzPdfgJWDnMuFFYw4dcyS5AIwJUrZGPRmc0rxfN8HOcOuuqgXpUNchOoMH1S0s6IjyhS8NmMEXxMVJscxiyvnAjVh6LjMKeFKoKdkaHKU8vBMXiTlVhFYZOQ9zMVdFJNJ1OJtU4PTDMWBkMDfzqojjPeh_sKPE0Yh_JvA4ervstpk2fRXC0QzCstewI342DxVoQc-hdqNFFih6UQib-dMArenNHb2Njr6hA.jpg",
+        "photo_url": "https://cdn1.telesco.pe/file/SLMBrrgfwU8RmQqtzx85qCve3U56yiIUlXUfCcnAwnC2Xr65A0nTCxCV09i7ArDWVCHJr1WktJNKQRw7QBgEiadBcLX0FVC9MGzJpWk5fc9JQrtE1K-byHfuMYZTnWJRXOEAx3V3rz8gUb8Vl61b3sPAKuWt_4BrjrsgFIJxp6BL-rjKCzBxCs4DOKDctFhni_gKpknQqPpTNFGKHl0oWWWWj82ql8dcYbu8PG5811rSP5GNwiWjMRwEUmdeBMoNGrNQuSgNIxYRFv_W5vE-pLMXIQWbgMyFx9OmmW42mISXm8jAeYIrTCZWFDqnLOnLTG2uJblH5D4l4SA10q6uZg.jpg",
         "page_kind": "bot",
         "not_bot": false,
         "dead_streak": 0,
         "error_msg": null,
-        "checked_at": "2026-11-30T13:22:10.452119+00:00",
-        "last_ok_at": "2026-11-30T13:22:10.452119+00:00"
+        "checked_at": "2026-12-07T13:04:19.679419+00:00",
+        "last_ok_at": "2026-12-07T13:04:19.679419+00:00"
       },
       "tags": [
         "群管",
@@ -769,20 +769,20 @@
       "fetch": {
         "status": "ok",
         "http_code": 200,
-        "fetched_at": "2026-11-30T13:22:10.872888+00:00",
+        "fetched_at": "2026-12-07T13:04:19.973205+00:00",
         "title": "SangMata",
         "description": "Bot that can track name and username changes and notify it in your group. Add me now to start tracking.",
-        "extra_raw": "137 792 monthly users",
-        "monthly_users": 137792,
+        "extra_raw": "133 721 monthly users",
+        "monthly_users": 133721,
         "type": "bot",
         "is_verified": false,
-        "photo_url": "https://cdn5.telesco.pe/file/HpPp1vOUj11v7uCRzprNqq8YZ44-53hfOQypOhSDhu1UQ3c6s2fWINMNIE364DyOsM5P3Yc-ETtH_Au135nrlIzLtFoLxGPHNfzY__laHFEt_hIsGqQEIgcddShrMhreqwAOe3ah_xDL5oHRmqmhQgaVPXCsgSkuKb9OdPz6v1bgECePO1OxRrENg6SqSY4GbkKDZrruttMLbO6BXbBAEgVBUpmxx0ie4dozIE1pzanqQHiNKLL_7DmEFbHedI69woVmMZgMKHlxQG8Sz1JhN695cfMlxM8tyNh8RgXQTZfn3_iCplPJKDnX_a2m84opkgMq1wxbm8ohG6gRxLelZw.jpg",
+        "photo_url": "https://cdn5.telesco.pe/file/GE9CDsyb4upMQxbVyczMLbgVbKMay9oH98MJjZLF3NG1rRFH3r00_SNFR7Fe5c3bYPiaYIheSvLEy73wpXT9hXkAOGvu8MeUVidtPBsl644I459NvG2aRp509Vhe6p1t0dsr6z9Ng2XtYJUv1UqBkwog0Me_9-ZfmStUXjs9lc2WI1taJFv8WaRlShdXMmPE__hLHYUvC2DJX1vexDCTtwIY2tZlbcqk5zo8cgfeGD5zwHsj-LO6XL9TDgHMi83BAD23OXJNtIx0CVNsJYMWeO-CBy5ERK2pm4OujxmUmkXUMAzB7luai9YFkKXy834gQjAqwOJn2-ROtm8UuTLTEg.jpg",
         "page_kind": "bot",
         "not_bot": false,
         "dead_streak": 0,
         "error_msg": null,
-        "checked_at": "2026-11-30T13:22:12.873889+00:00",
-        "last_ok_at": "2026-11-30T13:22:12.873889+00:00"
+        "checked_at": "2026-12-07T13:04:21.974275+00:00",
+        "last_ok_at": "2026-12-07T13:04:21.974275+00:00"
       },
       "tags": [
         "群管",
@@ -802,11 +802,11 @@
       "fetch": {
         "status": "ok",
         "http_code": 200,
-        "fetched_at": "2026-11-30T13:22:13.318476+00:00",
+        "fetched_at": "2026-12-07T13:04:22.265217+00:00",
         "title": "joinhider_bot",
         "description": "Bot to remove system messages like when a user joined or left chat group.",
-        "extra_raw": "11 860 monthly users",
-        "monthly_users": 11860,
+        "extra_raw": "12 608 monthly users",
+        "monthly_users": 12608,
         "type": "bot",
         "is_verified": false,
         "photo_url": null,
@@ -814,8 +814,8 @@
         "not_bot": false,
         "dead_streak": 0,
         "error_msg": null,
-        "checked_at": "2026-11-30T13:22:15.319511+00:00",
-        "last_ok_at": "2026-11-30T13:22:15.319511+00:00"
+        "checked_at": "2026-12-07T13:04:24.266247+00:00",
+        "last_ok_at": "2026-12-07T13:04:24.266247+00:00"
       },
       "tags": [
         "群管",
@@ -835,20 +835,20 @@
       "fetch": {
         "status": "ok",
         "http_code": 200,
-        "fetched_at": "2026-11-30T13:22:15.775102+00:00",
+        "fetched_at": "2026-12-07T13:04:24.564140+00:00",
         "title": "Watch Door [beta]",
         "description": "This bot can help you manage your group.\nHave problem about bot? pm @smailzhu",
         "extra_raw": null,
         "monthly_users": null,
         "type": "bot",
         "is_verified": false,
-        "photo_url": "https://cdn5.telesco.pe/file/VD8LVmnHbx4GxhGnN0TSwy2iWEPwj_52-qSJLQemf4z2uoKz1bnj8ygXT9k5mXd2mmoLO35iFrSIdaCSXPDHSAjqRwIZf5y1__LB202WeMzSzxCbKrtmQ_KKmVoj1OvN_6JLNlIh3LqlapgbcACBRHq1j7K4AQV960bgNzsZCtKw9a1wJB6z3ZdyyuPdthpIeaHE5sIsA70KUKbBTupJyXHIbdYqoWu3dCyD44XJ6HwYpJtsYBnxPgUbODTedNMLylapCLuR4QE-V3rg39BOSed4HUGvnMMsPHv-MIam1Ylq40ZVEr2K90wkmjlRO5OXWqRg9H_PZD438StBk1W3tQ.jpg",
+        "photo_url": "https://cdn5.telesco.pe/file/lK0XQT_kPrni3zBHpXU_HloyN_PELgdxmE5FRgdGfK_U7YWlh2lKFLXTOx-dtIvk3tUqyrDobe3pk90zP2kqGn-BEj3EnQc_e9wDuOTILtMKP0zsmTVPGy7bOCHwsP75MEbCXETS9ZwmtRwR7vy4ase5dX3GE7K0aqIAFYxkRTOlE4wEQ2yz3nmmb1UzanayIfXsc33tROcKIFau04Iya-CEs1Yrn5OIrqKVk8ceCFNbJKUuNyq-aDwa3Nfs3oMUckWfX1qTIQbF-jcorc6dHPfNP-HR9Th9ikitF8WimC17CIaLPB5wO6kLFRWa2dGlOp0VKwrxkOlhZI-08k3dWg.jpg",
         "page_kind": "bot",
         "not_bot": false,
         "dead_streak": 0,
         "error_msg": null,
-        "checked_at": "2026-11-30T13:22:17.776069+00:00",
-        "last_ok_at": "2026-11-30T13:22:17.776069+00:00"
+        "checked_at": "2026-12-07T13:04:26.565181+00:00",
+        "last_ok_at": "2026-12-07T13:04:26.565181+00:00"
       },
       "tags": [
         "群管",
@@ -868,20 +868,20 @@
       "fetch": {
         "status": "ok",
         "http_code": 200,
-        "fetched_at": "2026-11-30T13:22:18.214366+00:00",
+        "fetched_at": "2026-12-07T13:04:26.859091+00:00",
         "title": "AI在线总结视频 (DC5)",
         "description": "提炼视频内容与核心重点，生成 AI总结文本\n直接向我发送视频链接即可",
         "extra_raw": null,
         "monthly_users": null,
         "type": "bot",
         "is_verified": false,
-        "photo_url": "https://cdn5.telesco.pe/file/TwE20STaP6EgT6mF9W8W_yWlhpQDJk_zhW9kMFDXdICT_TPVA69jy4EWRuztSP-DoAdLZTVH006hjStAi_deI6oFmOV_VHpNKk3bOnICABatDnRhXyUnnVBLAS2yK7hERxiL62mgC8CO7wjtbtSgMj7mQH8pVGDXPLdWZUGgFyATKcCNLnMM-eu2wMDuWdxn6rcfcPcNMLG1DJKf0coyR7FUcGKqccv6j-xRIJg3Y7BtqHoH8h_-YcghbRFVxTDe7W6DxXKtmmYOMYkJvqk3hEbMH2axq3xmgQ9M9JRkOhFwLlGArXT_Czue09hAVAzeRJlFRe175H-ysKF0m5-48Q.jpg",
+        "photo_url": "https://cdn5.telesco.pe/file/o4OCZUoERTfE68ctLPh0uYqzFe0Wv0xPbpOQmkPG1uFmVwAbhXNMZ_vZ_GoGIMYDXHw5u5wMApq4wXnusvVgkvdwpd8wrW8yeiHRonVfiq8q8cEcD7ev80_csKuZdRc_CjA-0xGQIJ3bOTRkXz2p5JWX6KO60yjPK66mUZrs7Ys2TSDB-4_8njRQXPjkV00o0wE_jBh2y_DaB17sYZ1lPvC6qeg8fvqdtaU4qDFUyXwCq8on948MMSbOvp0KyAlXWGxKDHReeIoSPrhvfwa1lB2qVHWp9qpqJx5CMCANRcH6PP1vB3Z9aCjH_L-4Nmx6CHKrolM59l7yc7MKC0bGuA.jpg",
         "page_kind": "bot",
         "not_bot": false,
         "dead_streak": 0,
         "error_msg": null,
-        "checked_at": "2026-11-30T13:22:20.215354+00:00",
-        "last_ok_at": "2026-11-30T13:22:20.215354+00:00"
+        "checked_at": "2026-12-07T13:04:28.860108+00:00",
+        "last_ok_at": "2026-12-07T13:04:28.860108+00:00"
       },
       "tags": [
         "下载",
@@ -901,11 +901,11 @@
       "fetch": {
         "status": "ok",
         "http_code": 200,
-        "fetched_at": "2026-11-30T13:22:20.671250+00:00",
+        "fetched_at": "2026-12-07T13:04:29.153242+00:00",
         "title": "🇺🇦YoutubeDL - YouTube Download Bot",
         "description": "Download videos from YouTube and TT\nChief: @alexmboss",
-        "extra_raw": "35 983 monthly users",
-        "monthly_users": 35983,
+        "extra_raw": "33 732 monthly users",
+        "monthly_users": 33732,
         "type": "bot",
         "is_verified": false,
         "photo_url": null,
@@ -913,8 +913,8 @@
         "not_bot": false,
         "dead_streak": 0,
         "error_msg": null,
-        "checked_at": "2026-11-30T13:22:22.672236+00:00",
-        "last_ok_at": "2026-11-30T13:22:22.672236+00:00"
+        "checked_at": "2026-12-07T13:04:31.154319+00:00",
+        "last_ok_at": "2026-12-07T13:04:31.154319+00:00"
       },
       "tags": [
         "下载",
@@ -934,20 +934,20 @@
       "fetch": {
         "status": "ok",
         "http_code": 200,
-        "fetched_at": "2026-11-30T13:22:23.115270+00:00",
+        "fetched_at": "2026-12-07T13:04:31.446813+00:00",
         "title": "utubebot",
         "description": "Download and Save Video /shorts /music From Youtube\nربات دانلود آهنگ و فیلم از یوتیوب\n\nربات پرسرعت: @utubestbot",
         "extra_raw": null,
         "monthly_users": null,
         "type": "bot",
         "is_verified": false,
-        "photo_url": "https://cdn4.telesco.pe/file/shc7Ue9U8FgZZ1JZtkhZkAOOPcapx_UKW_og0npAWgp4-2b7njs2mBXvG-PMntPq1narkopgWCudisW0Lfx87bo0jRbhtL6ziKy_sOqkfLoS_Oj9mkYb3-sK-8hE03Hqrum7XcVzH58UIkGDcVBs_Hsx2OyeUudTySaF3l2eDEzbpZ0p2wWOR0gojlZk8tqvcnZhccpyobM66egQk1bBYTz7bVjDna2NvBv6iP6jzMjwtw63zivUWdJV-WRgWkynkkQ1G_dBNc5BcdqAmDCShMg9sub9Uei2QbnAFf4vlWMtEICeLGWBnDWGCms21PV6l_1ZudE3FLjRpEapuVPKFQ.jpg",
+        "photo_url": "https://cdn4.telesco.pe/file/oXEne4WJBxU9hlc_-dCknIPs5CROtpHahZz1opN0VNcbaSruAAJE2xO5wPeG2LGzcpRErnbDq2jPfCsZz0D9erqNbGGEdTDcvgdRaPF2Mz2Lu-AR8FG6lbdrQiNb4GQ548kqUoZHBfV8g08HO4JrpAU3HKDZWUng2LJPmkd9XCmTluBoef2xP4beYUX1C1CwDeUx8rIAGLgJaO4aubyutJ77XhV9_jVvBwWS21bkWgzYxg1iolPL4jn45oDmwF9YC8bsHPb7wgYWEwFQwWXoltROucOeHt0QOwB7s6Mzq3btiq6GEqf2oDQnz6H5oTnSwS4UEeuHYWZf51Ho7tCxOw.jpg",
         "page_kind": "bot",
         "not_bot": false,
         "dead_streak": 0,
         "error_msg": null,
-        "checked_at": "2026-11-30T13:22:25.116282+00:00",
-        "last_ok_at": "2026-11-30T13:22:25.116282+00:00"
+        "checked_at": "2026-12-07T13:04:33.447799+00:00",
+        "last_ok_at": "2026-12-07T13:04:33.447799+00:00"
       },
       "tags": [
         "下载",
@@ -979,8 +979,8 @@
         "not_bot": false,
         "dead_streak": 0,
         "error_msg": null,
-        "checked_at": "2026-11-30T13:22:27.578522+00:00",
-        "last_ok_at": "2026-11-30T13:22:27.578522+00:00"
+        "checked_at": "2026-12-07T13:04:35.742486+00:00",
+        "last_ok_at": "2026-12-07T13:04:35.742486+00:00"
       },
       "tags": [
         "下载",
@@ -999,20 +999,20 @@
       "fetch": {
         "status": "ok",
         "http_code": 200,
-        "fetched_at": "2026-11-30T13:22:28.041931+00:00",
+        "fetched_at": "2026-12-07T13:04:36.036551+00:00",
         "title": "TG Downloader",
         "description": "This bot is going to be shutdown.\nRepo: bit.ly/37NlOWm",
         "extra_raw": null,
         "monthly_users": null,
         "type": "bot",
         "is_verified": false,
-        "photo_url": "https://cdn5.telesco.pe/file/FRQ9Z559O6CjlR8zJ--_sBzk26P7ukjy2-CZOu_ZurjIcKsdpaIiNlnFIZ1ktOFYFjo3I6EypKCRWAu70c5XEC-3HFHU3p0Qxw3ZGL3DMG_es-ir6vxi1JCegNfSzALYv0N8q5BH8b_QpVN0b0KqvemGcpykMSGCdignRKCLZRRNXBDUcgO1_nYvt--tx8aZY-ak3rjdjzqSubAZV40XpjuPPMhUV9wWtFNyzlZBc2sbK3NsukiinzWde7ewDO7nquw0TismSbmOtqpQteg1UG0QAlmkfhFqU0N6p9fFO8d-7doX6wFnPAl0ru-u_UI3PWtaSzoFs12Xxn32yhHsHw.jpg",
+        "photo_url": "https://cdn5.telesco.pe/file/RX_7Ds0mK3UADvT1MJed__2kS4psNETn8NQcsKQ3ahUWhMAq6RBvDrkCHs_W-JSWoJNR716n7edqN6QV93FNzK3gkhYnNWQ7BNsrHT8473CcgQM8JbeJH-ghHlbMisJUjTGdY3wMPzlBFYJoMyKWypbioGtPgX276AgD2pqFVwmQl4aX-v-umis_e-evFA3pCHcxmHe_5LPDnieXY8i34vuka4NgZbHAAy7q7BvZZXgUCv1cwRvVnNVgfBhlUlyBeUxBceIcpjJ3kUp2oV1cTXyoDpzn3iTQ7q_QE4Cj0U5JBHGJCgoKSlFDKRWt8gJHDsT2ibOSS1jt7Ps7QoI_jQ.jpg",
         "page_kind": "bot",
         "not_bot": false,
         "dead_streak": 0,
         "error_msg": null,
-        "checked_at": "2026-11-30T13:22:30.042950+00:00",
-        "last_ok_at": "2026-11-30T13:22:30.042950+00:00"
+        "checked_at": "2026-12-07T13:04:38.037617+00:00",
+        "last_ok_at": "2026-12-07T13:04:38.037617+00:00"
       },
       "tags": [
         "下载",
@@ -1031,20 +1031,20 @@
       "fetch": {
         "status": "ok",
         "http_code": 200,
-        "fetched_at": "2026-11-30T13:22:30.495987+00:00",
+        "fetched_at": "2026-12-07T13:04:38.333326+00:00",
         "title": "NodeRSSBot",
         "description": "A RSSBot in Node.js https://github.com/fengkx/NodeRSSBot. Feel free to post issue or pull request. @NodeRSSBotStatus",
         "extra_raw": null,
         "monthly_users": null,
         "type": "bot",
         "is_verified": false,
-        "photo_url": "https://cdn5.telesco.pe/file/G4HP_ABW_f4nImmG_VKIxFajGuFSdX6_gddNI3vwczgnrdLGy-Ph9U_WQMPLy_2FL52CfKPNKCQBikOYpo9xvu3vY34cQajMCSuJdQZw7q1-p5b6PTkKUhH5o_ZnW8PUYZww5YXJBa9SWJS3BIJAxJKqLf6yiFaHQTjv2i0q8HN44RTiFHyRAtCYBF3RcHWjilULCeiXEUp4lEof8WwsH5KOHHJpqeA_CKUdRaB1dp4B-zV-sVZnrEyKqICOkD5obBSn7YoHht7splyNMo2yl-ZDx781nh0xppv_HTe0vCjx2MMv_0PQiBwp6rs5aRljiC9URjHstmIGOLMpgyhR0w.jpg",
+        "photo_url": "https://cdn5.telesco.pe/file/Y3rikNc5OW9zEQgTU7Qld2RBmOECE6BrDo1LGhkZyk0JK-E5vPUY5mx9ZxEpvcCW9xFcHbJmEVhswYVbRpWe18OtsDl1clQyMJGvfoD7sIRTNOkYnXOGyJnOKN-1PoC9rK5jZtCtKbuo7V_Dn23mEn2MVh_NVQb0xf8NdlgBf1G3E5qmAhITRubXuymhbGUBrvM4KRosvjFPOyd1mCnbOPHGbLhaRR-pvJKQfH3XrNvuq9ANAhr3x_X5mXAWcsgxsPLwJCTlrkRWYsrgyS8EyM7uH4iv3Wswd5zmRdLFSJ1TZcA2BZXwFFEmWPaswcMfGlj5TgJzt7cC9-skLxkefg.jpg",
         "page_kind": "bot",
         "not_bot": false,
         "dead_streak": 0,
         "error_msg": null,
-        "checked_at": "2026-11-30T13:22:32.496971+00:00",
-        "last_ok_at": "2026-11-30T13:22:32.496971+00:00"
+        "checked_at": "2026-12-07T13:04:40.334938+00:00",
+        "last_ok_at": "2026-12-07T13:04:40.334938+00:00"
       },
       "tags": [
         "RSS",
@@ -1064,20 +1064,20 @@
       "fetch": {
         "status": "ok",
         "http_code": 200,
-        "fetched_at": "2026-11-30T13:22:32.962857+00:00",
+        "fetched_at": "2026-12-07T13:04:40.709643+00:00",
         "title": "flowerss",
         "description": "flowerss是一个支持应用内阅读的RSS机器人，源码地址：\nhttps://github.com/indes/flowerss-bot",
         "extra_raw": null,
         "monthly_users": null,
         "type": "bot",
         "is_verified": false,
-        "photo_url": "https://cdn5.telesco.pe/file/EudlMKLi-VmVM_o5B5AzmOkbfAMwGkPQCkR2aZeiTjo4pQraL_cJbGhLqmMqELQFJsEsJg0LaDXS24-BgLleuXVf6pi7MtUpNJ1_o9ZRVUlldOLk-kD2afNNcQlSv-Yn9Uqbg_0a8WJmfY44Rb6z_kpl61MTFtTXK0Y0XnuFeA_S9CtXYXJxGkvm_0fazpYejbcj8t4lDoTA9geFKol_OPoSBb1XMk-VW1rjogf0kucLN7_Iptushwx7oRiElXdS9Z7NWBheoQ-lgbwajfoThQkF4rR-ZzV6oeNx4RX7c5LHjHNpqfi7B0sn3al0FIOZpfZsvDZOzjHM81mJzz9tjw.jpg",
+        "photo_url": "https://cdn5.telesco.pe/file/a7ekj6W3Rn2L2pIfUOaTb4Uebg-niVUA3xcM740tRc53u5Th_LrgNBwmIc3nKNmxCj23nNxX9pIOb-W7Nqg0RqzTZkFowObQRinznqm-LtWZKgrxcBrYD8pxDi9N6flM8n4DdT5gcd4wM-kSqW4pLd337eMKZHnrw-p05OTyS1IHI0GU8YLJ1czlRRCLlovGRbyUVXHKHaNia1D5x0APb0Z3Tf72iYJ00hiWdWvT4Zpl7HgK967Bdw6sBhJnZfV_FSJQYAR1YUa0XGa5tV8rpotaBNL53uUQYwR2zeaANfV4VioaH9n1AXKD5xTPJ0cQ_I8huxrkd7iacDGaLCkcTw.jpg",
         "page_kind": "bot",
         "not_bot": false,
         "dead_streak": 0,
         "error_msg": null,
-        "checked_at": "2026-11-30T13:22:34.963896+00:00",
-        "last_ok_at": "2026-11-30T13:22:34.963896+00:00"
+        "checked_at": "2026-12-07T13:04:42.710660+00:00",
+        "last_ok_at": "2026-12-07T13:04:42.710660+00:00"
       },
       "tags": [
         "RSS",
@@ -1097,20 +1097,20 @@
       "fetch": {
         "status": "ok",
         "http_code": 200,
-        "fetched_at": "2026-11-30T13:22:35.401372+00:00",
+        "fetched_at": "2026-12-07T13:04:43.007218+00:00",
         "title": "DropMail.me",
         "description": "https://dropmail.me/ in Telegram",
-        "extra_raw": "27 728 monthly users",
-        "monthly_users": 27728,
+        "extra_raw": "26 381 monthly users",
+        "monthly_users": 26381,
         "type": "bot",
         "is_verified": false,
-        "photo_url": "https://cdn4.telesco.pe/file/YRjdNW7RsKasWu0SgkX_a3_qvueScWL4soKgCKFVQ9edy9y1TZ_XaLrZVob-qZLjBkL3zKOOANRhrxRFBWZvF5aHNaJtpJqGSHOIoj7hrpNy7bkk38D1k6Vh3G9HcDebmckzrDVZKbFf5TB5YJo9TsEXghmFslwp0do-Dp6lEUqqCrDAECI3vnseDuJqXcZDiFzA4kPeYb_V9CBqZjQFrjubHfuFffPf0rtSGOWFlJfCedS2nPhFEH__cqawFqecUEhtImrbHc2H1rZOXJw_craSQfDZ--p08UYHU-4qjNvrlOp-HIQ8lAgs-vnBPwvW7qaXuKvU00lAwJH49J4loA.jpg",
+        "photo_url": "https://cdn4.telesco.pe/file/jx3jx6Go8cXWHurX5azaf0ZPL2ytS_kac2-Rs7nwGUq9BwX0vQdESFdb_qMQXrYKLlJttKOQSokeb_ev9g58xyU3FNtbqatRMElXT-FH0JCNgjb65aaLPjGxNP3FXOmYMliUPiGt-DrB-xrtUb1bFzgoOTvjpQ4L4qb1d3nXj2t3kWJSFo68_6MwusLQsyi6Dy1zRcwRZgC9XbZ8HfOmtSvAFbsygPr3ua1SHnaCEOZhCSR8YGg-4JBPtcUepUU7fHOf3W3pGa_2lGEB6RabwVvUlzOh-QFZSP96QvNfcWwVAZJsKMfxdOMXP7LlVfMcR3UTfrYhKAYDzVh4Rzo4pg.jpg",
         "page_kind": "bot",
         "not_bot": false,
         "dead_streak": 0,
         "error_msg": null,
-        "checked_at": "2026-11-30T13:22:37.402535+00:00",
-        "last_ok_at": "2026-11-30T13:22:37.402535+00:00"
+        "checked_at": "2026-12-07T13:04:45.008358+00:00",
+        "last_ok_at": "2026-12-07T13:04:45.008358+00:00"
       },
       "tags": [
         "工具",
@@ -1129,20 +1129,20 @@
       "fetch": {
         "status": "ok",
         "http_code": 200,
-        "fetched_at": "2026-11-30T13:22:37.865191+00:00",
+        "fetched_at": "2026-12-07T13:04:45.308460+00:00",
         "title": "dicbot",
         "description": null,
         "extra_raw": null,
         "monthly_users": null,
         "type": "bot",
         "is_verified": false,
-        "photo_url": "https://cdn4.telesco.pe/file/YlVHdPwLW8qpo3odoXN-R42GLRR7V6kvH7qcPZpzqndneDCyC-5WvhM24G8C-3Z7DfKRaZ6O5XuUWXTdWAhfQQ2d-rtb8ZEye0lZDcLXQ4qNJ6I7MXFahKUUAY7mDryuKQL7nLnTpcp9N3RWwj4zGMmnpHRy-ZLPaUelVcEDYRSZCc0GFv-qhrvCYP8Z1Ga2asiwGu2alJBceeMSEXNPZuLfw2uTRTOMztWiy0aUQ8-47CTtg-zy6uAaOdBH91x0gWOsQDTxpyyLGYvXkOahBux8zMrs1yLXU3S7jHhOzlI2E-7fiGnZl8QAgThI-tOuXDhetTBRsnMuIv1iut8YXg.jpg",
+        "photo_url": "https://cdn4.telesco.pe/file/nnKnmWJ4irKNq6MLvaH52sOZQZv3Z3n6rLjRFdoqT4gUDg1XB57jhjf30jYEelT1StbbRFnK6ARI5g7TdSS5xovWEPIw3skvxIC_Ngim-99sSzc7OEhYeQeoM_-WoAc_Xc_EF5jfWVCZA398B6Le5nU-MGyc7oHi3drqLhBsrzYEnDDgp3z2Ov8_LRbaq15AJxR21TS01Ycv97H4wEWfNWI5zR88K8YDHA7wW7Q_7XLchmYcc5fpAGNh2EJehBvEG-D1x43WD48IaVNFpVLlq5nyP34sSAAM4iV312o0e1tTRKkJMlnYQWdOJD8uilAHm-vM30iQb7upIJd62JpkcA.jpg",
         "page_kind": "bot",
         "not_bot": false,
         "dead_streak": 0,
         "error_msg": null,
-        "checked_at": "2026-11-30T13:22:39.866186+00:00",
-        "last_ok_at": "2026-11-30T13:22:39.866186+00:00"
+        "checked_at": "2026-12-07T13:04:47.309531+00:00",
+        "last_ok_at": "2026-12-07T13:04:47.309531+00:00"
       },
       "tags": [
         "工具",
@@ -1161,20 +1161,20 @@
       "fetch": {
         "status": "ok",
         "http_code": 200,
-        "fetched_at": "2026-11-30T13:22:40.322551+00:00",
+        "fetched_at": "2026-12-07T13:04:47.603326+00:00",
         "title": "Weather bot",
         "description": null,
         "extra_raw": null,
         "monthly_users": null,
         "type": "bot",
         "is_verified": false,
-        "photo_url": "https://cdn4.telesco.pe/file/CHFkfaakERKIUJ681LCqEDXLO5nfQVHy2ZsOkrMTU4t6Pa9t4CNjzpHgmz54BLG_heL-YIJIDFbMZe8Y3Z0unzXAyDqVfCeae9ADA0ooWPxe3Z03SmmXYg69n6AXqyhw4EZOVs7Smw8yhvaOH5GmtZajx4f7v1XrP9cZ1oCuPkSwh31qR9qyIV_LaSDtfXPDpK85wtuJ17ypuMEh-GViy5NvNuywaEF7hQKOz7388QhvqUWSww6cPmDn2keB5eoWhV3Bdv6kr7eq59wPeo_ew4hlDZf7CyaAP0PfKultHgCNvcX7bLXTKyzHz_GqKKKbDlyzv9b36d-jGNPnK9GoCQ.jpg",
+        "photo_url": "https://cdn4.telesco.pe/file/C1Jpt4Ev-3PFtc3RceyA1e_sJL43nTshVe8orEUA5NPhVyL-_BkGU-PsrQHB4Y7_YXKOliOUlT7lvPyqaoihbH81KyrGCM7w2GXtGkleNwL3Syo4PymLwQFqdU_DEhc8uWmysJL9mHYXii3WbcLTiLtEvaF8Pptb-rMNsl9f-guas4uC8wPVyvcevWLARlv2JaMATS-tIY7-HcxnP6RiEiJQyMHyQVmmgY9rtwWchM9EpeCo3OhUxatSniG0S0D1DUnjelbHv0Vysabxm0c-rTjM1aWAZpDJAb0CHeGVyR8AulzyPt9ek5iOXMZZjl8iy_SqmXkCx6o1TF3qbN-I3Q.jpg",
         "page_kind": "bot",
         "not_bot": false,
         "dead_streak": 0,
         "error_msg": null,
-        "checked_at": "2026-11-30T13:22:42.323549+00:00",
-        "last_ok_at": "2026-11-30T13:22:42.323549+00:00"
+        "checked_at": "2026-12-07T13:04:49.604443+00:00",
+        "last_ok_at": "2026-12-07T13:04:49.604443+00:00"
       },
       "tags": [
         "工具",
@@ -1193,20 +1193,20 @@
       "fetch": {
         "status": "ok",
         "http_code": 200,
-        "fetched_at": "2026-11-30T13:22:42.769651+00:00",
+        "fetched_at": "2026-12-07T13:04:49.901051+00:00",
         "title": "APK Downloader",
         "description": "Download latest version of any free android apps and games. Also check our site https://apkdl.in https://apkdl.net",
         "extra_raw": null,
         "monthly_users": null,
         "type": "bot",
         "is_verified": false,
-        "photo_url": "https://cdn5.telesco.pe/file/nDBNatTCwpC8SEdiqj_V_Ey5FXrW1XYKN75WWbot-Lr6PFO_lAPF0F5UwOplJzNfod-lTMy8XNB_q7l_syOwMbPngtvk0pHpD7zwhnFOEFF8VRf1Ta4milrpKMQzuxNoRwUTpMH5JHlgj6QY-sGWrLfh07Ie0npZdyynI4-5fFUXKBERLefxWFuAYYXJZ83WUnOieoAJvO2xU304tLjezd9CsdxcYjp49TqouSJG7gYkFfc2R4IPaRfrTxw627eG8KDqnGVc3zKcfZh0I9bEcWQ20-sCQn4QjdON7KvccSoIvAJXDodLH67Bzn70lUhVtruEKlakcxob0ehPbSMhZw.jpg",
+        "photo_url": "https://cdn5.telesco.pe/file/rDYYevm6TJiFjiB5HF-NTOzddiE4KCcDoVqXZ4zvIX9bUZIo98INcM2GZ89uQ84tPLVrKXSxX49kXMx1xAW1TnLearamcZacZhNnP3DDqzbK1oe13IMCRXYJWZGVu2CAKRLY4-CcCbqjXajZ7VuAf5yRb3DZsy2FNCuqNW9E5mHmzmtGP4Lds1696b-Sx1xRAUT2fwOXwAUB37F-KSZcFhbx4fFtZW_OZ_wV3-rcUYh5VRNMxmTqGpx5vKJHSV9is5NPIZwxmtSAebpYXabjYm1-WBWt1z0KQjyxXJTAK1CER6bpa5x-XzLjMMVQqr-nNmN-fo0JLi1YlAw529C_Pw.jpg",
         "page_kind": "bot",
         "not_bot": false,
         "dead_streak": 0,
         "error_msg": null,
-        "checked_at": "2026-11-30T13:22:44.770652+00:00",
-        "last_ok_at": "2026-11-30T13:22:44.770652+00:00"
+        "checked_at": "2026-12-07T13:04:51.902112+00:00",
+        "last_ok_at": "2026-12-07T13:04:51.902112+00:00"
       },
       "tags": [
         "工具",
@@ -1225,20 +1225,20 @@
       "fetch": {
         "status": "ok",
         "http_code": 200,
-        "fetched_at": "2026-11-30T13:22:45.202177+00:00",
+        "fetched_at": "2026-12-07T13:04:52.197617+00:00",
         "title": "Lottery Bot V2",
         "description": "Telegram 中文公平抽奖机器人",
         "extra_raw": null,
         "monthly_users": null,
         "type": "bot",
         "is_verified": false,
-        "photo_url": "https://cdn5.telesco.pe/file/LZDUpASz3PqSPT4T6f9tBOpgylRe_FA-8XdtlfTUNBsveiKWfkpvPUm2cqEVutjbsJHSpT6633a0oDGB9H1O49S4Fd3L58ZeEcDBZQWFgjSNaIXQnNP9X9J6zZgEop8KQYb0x5tQmz9HImGaCo145uQfjhLn04FqGlllwRKRH2OJfUU0mUmUPqMP6vyG2YCRkvHXCQpuwTYy3C4ObKTkcy1TYIxHdlRRotzApEYQ2CsPEHkKz7U6U1K1PBtL87Krzx8hlNjtAbyLXg1ZCjaimmJmZEa8zG6zY180Gdwdg-AH7_W0nNHUdDZgznhL8If_IRwh8rTX6hXcvEvRWcHkDw.jpg",
+        "photo_url": "https://cdn5.telesco.pe/file/dstyp2N21R85Z2htSF4N1hS8PbrueOeER0Pu5DyXU7Tmn8rFFjrmmvfe55RqujmgS6eT4yMVYb0Yein_gBrWaUefVy4DV-94vpjZa07DO-7R-rchxWsyXUHjjez7f8XxY1tx81erv0GLy17uiAMkQphI9ckt78wBaWAxE_YsOMv0NhbE6CuJ-7sus16daOqWP6M0mv53ImH5uKCsFUWPZRSBjPNsH2awYVHb4YjUWoY-6uGsgxgKwJTes8bP92rOz1deisrg2FQIMTybb3hS-izxMR7ujk4YuNQeXYm7_b1IUrkBb8aC7VJqYyqkG91X1UPocf695gbCx-NGGfHTdQ.jpg",
         "page_kind": "bot",
         "not_bot": false,
         "dead_streak": 0,
         "error_msg": null,
-        "checked_at": "2026-11-30T13:22:47.203177+00:00",
-        "last_ok_at": "2026-11-30T13:22:47.203177+00:00"
+        "checked_at": "2026-12-07T13:04:54.198606+00:00",
+        "last_ok_at": "2026-12-07T13:04:54.198606+00:00"
       },
       "tags": [
         "工具",
@@ -1257,20 +1257,20 @@
       "fetch": {
         "status": "ok",
         "http_code": 200,
-        "fetched_at": "2026-11-30T13:22:47.647059+00:00",
+        "fetched_at": "2026-12-07T13:04:54.491494+00:00",
         "title": "抽奖助手",
         "description": "TG Bot 之父专用抽奖机器人",
         "extra_raw": null,
         "monthly_users": null,
         "type": "bot",
         "is_verified": false,
-        "photo_url": "https://cdn1.telesco.pe/file/YgD7ShP8rwa0mqI8Dd9mjmBzMvBTbkL-CAbz2yDYi8uJudNzJtUgnCcnXdPYVboAvW2phcvl2nnzW3yn0jVPtMd-ZIp84XUNSvEXwW1N6uSyRve17EVKz5bH-dgiahvQHc9vtbTMX1jlOcnWs9qaeaaxMYzfLqmic0YE9bjUJpcs7LZRkhXyYORXZET99yJweTc_rWolxXq6DozCNARFlBzi3G16z2GB9vy9--GBhCvYDLHKCxzqVUiI8HT_QGdSmLuW9L9KJsOdFhp2GB6GY79fyEwaHp-tZZxLhSmQXxrDDTNHmaaUYkA8tI3JWm_SiTM-kE2sAgjIOtmaHRH_cw.jpg",
+        "photo_url": "https://cdn1.telesco.pe/file/C1FoHxmRid2cVuBqDjrNgGGvTB87it_7qQa9vA3i63rKkKjqGItO6tnB_8_WO6xNCKa34u241Gs7lSWbCf-NFqRViK3H_fQDcQyOzKjThTI7ex4qS0X2iSVkJOQwC6W3hRB2EISh8aEPAKhbwLFkP8UWXFP1qCb5mFKOn0e2hyZLNeCGO_dfWEfeMxnv2ejT74XXDwR5P11pr1O6I7kJsnA0d9Yi5tgUCEZcNyEpnJl3lvDJWes0j2gHNqFHNoG5NbkQDWia0cn1ioLuhupBLAIKxupLUVQS25iF4u_NHInSQp-b5Iw3nqeUCSTmBDggeok7eZSDbfXBhKhYUIDFRQ.jpg",
         "page_kind": "bot",
         "not_bot": false,
         "dead_streak": 0,
         "error_msg": null,
-        "checked_at": "2026-11-30T13:22:49.648043+00:00",
-        "last_ok_at": "2026-11-30T13:22:49.648043+00:00"
+        "checked_at": "2026-12-07T13:04:56.492579+00:00",
+        "last_ok_at": "2026-12-07T13:04:56.492579+00:00"
       },
       "tags": [
         "工具",
@@ -1289,20 +1289,20 @@
       "fetch": {
         "status": "ok",
         "http_code": 200,
-        "fetched_at": "2026-11-30T13:22:50.095163+00:00",
+        "fetched_at": "2026-12-07T13:04:56.796069+00:00",
         "title": "Pay Bot",
         "description": "群拦截付费进群机器人，如果遇到支付后无法进群，请直接提供支付hash给开发者 @uwantme12 ，其他合作也可以找开发者。支持中英文群，有英文配套翻译。付费机器人更新请关注频道 @payMasterOfficial",
         "extra_raw": null,
         "monthly_users": null,
         "type": "bot",
         "is_verified": false,
-        "photo_url": "https://cdn5.telesco.pe/file/r53d-fkL8zfNxjHb4kDlSzVsvFe5WRA985GleyrWY5Xm3js0d_Fd-IMurNqbbbhr6EHU4oYF4mf_ec0RjCfJHxbTbEgN0FacUX_1PHdM9elyoAqYznF5X19fj7RL8-5i4EVANRAXmOVNoqZJ9wrfqsYLnBY3VVotfTzBRUBt-iQtjYeB7TpGAqyhfXce1Hr9cHQ80AyK_6NyATM8nD5p-mCR2WzbtggB6M9--sz0S7G8db_Gv9TCq0LnoVaHnuN4MV55McbsS9NXNFnuU2D3EdkLZMRBK7xzoIvjgAClWIarLHs4ZtGtx-h_NDCbDfdquWCofPDbNNjZdaKDcD5-CA.jpg",
+        "photo_url": "https://cdn5.telesco.pe/file/lCWmGZU-bholbAkGPcibrJ9dEvy3GxsFZw7Sl2weMVp_f1Wo15B_18N_VIVJW8FtbQYMC188vO8V4FCWz_lskh4vcxgAmnOlTa3K_u0x1i6-4f_Ab3cDEWFqXNZm1HOYYfceP_LYN8SmK9r21XaMPl9GslD6hgiLve9bK05w-td_1uBPy-lISGkq5HjKBrokO2_5kiNHW82ikYY3mtnJZPbMk4KBrbnYA0cA7e4EhLL13WIeg8-xKgzruzYPpVx0UdYCUuQGJCHnS--8losQLMz4nFSyusCsBmxt70K--7kiAs13zeLczil9Te4_klVUrspWSQN1Fa7iWd-4UHtwfg.jpg",
         "page_kind": "bot",
         "not_bot": false,
         "dead_streak": 0,
         "error_msg": null,
-        "checked_at": "2026-11-30T13:22:52.096160+00:00",
-        "last_ok_at": "2026-11-30T13:22:52.096160+00:00"
+        "checked_at": "2026-12-07T13:04:58.797141+00:00",
+        "last_ok_at": "2026-12-07T13:04:58.797141+00:00"
       },
       "tags": [
         "群管",
@@ -1334,8 +1334,8 @@
         "not_bot": false,
         "dead_streak": 0,
         "error_msg": null,
-        "checked_at": "2026-11-30T13:22:54.535913+00:00",
-        "last_ok_at": "2026-11-30T13:22:54.535913+00:00"
+        "checked_at": "2026-12-07T13:05:01.094907+00:00",
+        "last_ok_at": "2026-12-07T13:05:01.094907+00:00"
       },
       "tags": [
         "群管",
@@ -1356,20 +1356,20 @@
       "fetch": {
         "status": "ok",
         "http_code": 200,
-        "fetched_at": "2026-11-30T13:22:54.949519+00:00",
+        "fetched_at": "2026-12-07T13:05:01.393251+00:00",
         "title": "OrgRobot",
         "description": "Bot to challenge a user with questions when a user joins chat group.",
-        "extra_raw": "36 175 monthly users",
-        "monthly_users": 36175,
+        "extra_raw": "35 066 monthly users",
+        "monthly_users": 35066,
         "type": "bot",
         "is_verified": false,
-        "photo_url": "https://cdn4.telesco.pe/file/IqEQEDKiC4vyfYBa-FfDcuuwMug1l8ftovwUhdPHhnGOPEP4hIXUaaGpdN8A7ow1zH8GZ1dvGdkUN0KSe5h2bHX7hipTteSvdmFZVZA5pVilrE3uXCJ6VLqtapUX_PQmWLgNwYKKf-OyJINVH72u3QVPs_eitc6Oq5_R6lSHG-cE3CAhPPysjnqRYHEMD39tYV8XEdZM_XiaG81WF87048dIPelMLRlUkwJvborW0xH2vOC07pT-re3Xp9QR6uTrx4ffeNteySBiU7HhUjINzPEERTdp2ok_km8wfk48Y53zl4qUB1phmmGQpVD9b0fm9DyvazAJGLkbXj4xK0slzg.jpg",
+        "photo_url": "https://cdn4.telesco.pe/file/DMMc0GTLZWjl7JWrP2nyPaYjq4qXf2qr3JdqOlUfVokyRN8p08uWlHbOHX-J9b3Fuu_LH0kAAwUO3HkV-coygEdMmHOzmkgggICl7Ev_Hizx5vYR--NnmGaFuA2xL5xcTcFrDHq9dGLssUn5yWhRdltvdCOZphOQrdgFsfG70CdgfYO0x7kEbIL2llCMoG5SkSFKNEzBK3W9gm9QzEpN8vbteuoma-h-va5YDqHiUIeDp6tlBTd1o5ry9JEM3zjmIo_JX-BgQc6Vy3GQsLnJeaWAFw8mML07gqWvaqy53jOLSvN10fS4QrDYPGu70DVoH23EWC26YpUkXLCoBZnH6A.jpg",
         "page_kind": "bot",
         "not_bot": false,
         "dead_streak": 0,
         "error_msg": null,
-        "checked_at": "2026-11-30T13:22:56.950532+00:00",
-        "last_ok_at": "2026-11-30T13:22:56.950532+00:00"
+        "checked_at": "2026-12-07T13:05:03.394339+00:00",
+        "last_ok_at": "2026-12-07T13:05:03.394339+00:00"
       },
       "tags": [
         "群管",
@@ -1389,20 +1389,20 @@
       "fetch": {
         "status": "ok",
         "http_code": 200,
-        "fetched_at": "2026-11-30T13:22:57.378721+00:00",
+        "fetched_at": "2026-12-07T13:05:03.685095+00:00",
         "title": "天童AL-1S🤖 Powered by @TooruchanNews",
         "description": "一个用于加群验证的机器人 项目捐助: https://afdian.net/@tooruchan https://github.com/Tooruchan/Telegram-CAPTCHA-Bot-pyrogram",
         "extra_raw": null,
         "monthly_users": null,
         "type": "bot",
         "is_verified": false,
-        "photo_url": "https://cdn5.telesco.pe/file/kHot1Qf-hYvPVpsFHX-TbfrClpMS5HS83HSqyUuW8AkJeZhaP51muo41feX2HICS5ZygDbVEQvxg8CPAnn6THHYr0UPIOMU0IHTgfscoXNhqTrKeAlbOg_tazzhoYx8ucmz0WuZ9JdkSaosrqTh8Y6VzFapC_-NSUjDwuZpnh0In0DQn4Vzn9d641PeQQJ-o23fuAgMhFAt0JBrVuMWU5rd26HVqzztt7PIs5AOHau-fgj990_Rxq1-V_mN-bq5FFQwSTpuVX99gi28j8Zl8FXZ19GsPgxCGg54tH2gmL1_3gJ8eJ8we8SBf-dmQeidwmiXIEiznRbnEoMfQ8T4q0A.jpg",
+        "photo_url": "https://cdn5.telesco.pe/file/H3DqREAd_xnARN0AOjzzPLuGOauQLVRkjg5FuxC6hErKNsWP4s3Zck0l5csNs8BRAFXehkqPIFBJ-fbTdO8GZi8KRCLcHJKYsQEpjw87sdF-4ECqqeDjYMSo9n3ErptP2ZV0LYMKHt20MzSUnSyS8Ja51mZ30xJYFECZWPuWhLGZGixYwHwOGLZJYnFQzeEvKJLN5zWOfrhjlClMoCBCnNlo9SQ1mOuVqZvw9fgABTVJCwWthFeovxNGYCPYnAdhzLW1pFEANBUfbcMVRIt3vkMkLkeYhYgwWBqdcQqr_LUEheHrwoysMDlTsOiVD11XogquNDQyOeshB4wyXC35Qg.jpg",
         "page_kind": "bot",
         "not_bot": false,
         "dead_streak": 0,
         "error_msg": null,
-        "checked_at": "2026-11-30T13:22:59.379667+00:00",
-        "last_ok_at": "2026-11-30T13:22:59.379667+00:00"
+        "checked_at": "2026-12-07T13:05:05.686141+00:00",
+        "last_ok_at": "2026-12-07T13:05:05.686141+00:00"
       },
       "tags": [
         "群管",
@@ -1422,20 +1422,20 @@
       "fetch": {
         "status": "ok",
         "http_code": 200,
-        "fetched_at": "2026-11-30T13:22:59.818545+00:00",
+        "fetched_at": "2026-12-07T13:05:05.980147+00:00",
         "title": "LittleGuardian",
         "description": "Manage this bot on https://telegram-bot.app",
         "extra_raw": null,
         "monthly_users": null,
         "type": "bot",
         "is_verified": false,
-        "photo_url": "https://cdn4.telesco.pe/file/GRhhE_pytjWiU0tnngqGdrCmQ1S2prbR33L6ObBc0FWwDKOnI09gBCATLK6cGtlJcntfhw1AEdiqmwuYnEflNnWfz0uaPSjzmNAYZxOLqYoOr4bs4NR0JQ6whF1CRB1A65EbU0WMMnbgNbTuIlSRN4SDArqPb88cXCrFpJn1xB7Tj_cqOAX6-CQUk_XhH15KFhcLDIW_GxtVuLP3ZXOnYpQiNWM6qVKTdfGjFKLUinfp2nGqRLpIW1bjT85QlpgC2zv8SfwTsTN_NpixM_g3d0oG-O2QD634G-WpTEUC62WaaULll9J25joEvnbomSkIER_lboKhbGX6J60kASwaQw.jpg",
+        "photo_url": "https://cdn4.telesco.pe/file/K0N2F8ScsLORd6YtwWvY7EO_9luOG4apblB8Y6dhPA-AP7FBZOlB1N8UGh1CTUFqudJN-tUv87OCo2RTIAPayfoZnkSxmU4gFunO2QyFTVvYUm4XDpEa_1u09wInXJKOTcG70vesyXVVUf43bLlnurp-6hYngweGolr5hYFVduupJ_v4AorNCUNMTyocCZKOAgkT85WqGbEqC-La5WdFRWiy2HhqHDyf9LUuO59Ro5F_Q5pdJvsoDMD9mj9de0iNFXZHHARZYlCHYPOaQfLGGBfyRixfWJn2WVHY3hBaWBjaEPn3d5_w7DpuUgIHAuS0pfXqsym1gmiOACviF5OxZg.jpg",
         "page_kind": "bot",
         "not_bot": false,
         "dead_streak": 0,
         "error_msg": null,
-        "checked_at": "2026-11-30T13:23:01.819521+00:00",
-        "last_ok_at": "2026-11-30T13:23:01.819521+00:00"
+        "checked_at": "2026-12-07T13:05:07.981219+00:00",
+        "last_ok_at": "2026-12-07T13:05:07.981219+00:00"
       },
       "tags": [
         "群管",
@@ -1456,20 +1456,20 @@
       "fetch": {
         "status": "ok",
         "http_code": 200,
-        "fetched_at": "2026-11-30T13:23:02.269834+00:00",
+        "fetched_at": "2026-12-07T13:05:08.270998+00:00",
         "title": "AntiServiceMessageBot",
         "description": "Removes join, add and leave messages (Service Messages).\nMore ad-free bots @GroupOwnerBots.",
         "extra_raw": null,
         "monthly_users": null,
         "type": "bot",
         "is_verified": false,
-        "photo_url": "https://cdn4.telesco.pe/file/Zqfe55-AX6N8QDsfvvqAxaAWXmiQEz5CEzDaZlpjSM16D-b3Puxebr_l6RPJoFegUj3fx474LR9-wKO_rfnLW7HZGUOc9-AySrvVq5pHwfqTrqb67JtYvq2SXAFPCzoKhXyGGHyC7wiOl3X5nvNokV8ebbNN6SB2krd0qrul4v2agEQYQfUSgc8rERmoEBqI1hH5jd--oGSu6zVBg8Dwg45TrJikfWV3H-JWGud2NROG2BFCschUEoOxYZ-yiLcaEjfhjFG2iU7aIjAK25U0y43hw4_b5wXwAqcLgWT8pVKVYXVZjEkSp1TV8wpCdwVbokpNvABLLYliNo1m0ExGcQ.jpg",
+        "photo_url": "https://cdn4.telesco.pe/file/p8y2mxxEYDKHbBq7RGC0ntLy2w5-emGKO7jEyiz2luPO8_hFNrwT8_Y7Z-87k0ZuOYIoAh2-leMApiUI0VQ6NIgdsMsVXpIIto4oB27BLfBVbc8uAvzD6Sb5i8kK9ZBWwk3k0dcVM36eyK4W8unFz-DLLNfV_Nsnkv5Vjd8app0oB8iryKni6Ev_kGdkGDmgj8b8PEuBQz9qPsAR_RY4GGftjpVinb7b4bn8z_vARm0x1Xysdy1JkBPF1iQXh6aEJh3UwWuPzH6X2GwpOcHO1NxoUTI8nQAktNTyctmeMm_3s8_M2QQCdWqlzLkS7OA7arF8A7dwGaApBpTFX_D84g.jpg",
         "page_kind": "bot",
         "not_bot": false,
         "dead_streak": 0,
         "error_msg": null,
-        "checked_at": "2026-11-30T13:23:04.270871+00:00",
-        "last_ok_at": "2026-11-30T13:23:04.270871+00:00"
+        "checked_at": "2026-12-07T13:05:10.272174+00:00",
+        "last_ok_at": "2026-12-07T13:05:10.272174+00:00"
       },
       "tags": [
         "群管",
@@ -1489,20 +1489,20 @@
       "fetch": {
         "status": "ok",
         "http_code": 200,
-        "fetched_at": "2026-11-30T13:23:04.716659+00:00",
-        "title": "抽奖秘书",
-        "description": "本机器人由峰哥开发，关注抽奖活动公布频道 https://t.me/FengDraw 一有抽奖就通知您。 意见交流请加群 https://t.me/fengsharegroup\n购买会员请移步 @fengfaqbot",
+        "fetched_at": "2026-12-07T13:05:10.571282+00:00",
+        "title": "fengdrawbot",
+        "description": null,
         "extra_raw": null,
         "monthly_users": null,
-        "type": "bot",
+        "type": "channel",
         "is_verified": false,
-        "photo_url": "https://cdn1.telesco.pe/file/szljlxsGpoEDtB2DDVklltXtOX1qVRAEmyqe--l-gAJ65Fl6lh-2eFqtfNPjTb1ib5r4wb2Jbzox6PGOS_ebxivuLEaAz8JKKo7orXe4hKV52ySRP8rvH96SB5QydX3dPjC27gu88crAx7XY4UyU4382LLPDZh31iBnimMKGldZVBx0EUe49eJgJoGtSEUICbZxevILGDv1HyZLB5wkIASRbTiEdvLzedfzgKsDKJ6NhUF4BJc1akzw4VLbLMpVYBnnCoY7jo6IOqicR_6cCIHfBqCQMBlYRoyoTpUUVZm9V2EjnuYjO5n_gXNXgdvNGGGq6nveKJJLsHM6BFMAR3A.jpg",
-        "page_kind": "bot",
-        "not_bot": false,
+        "photo_url": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzIwIiBoZWlnaHQ9IjMyMCIgcHJlc2VydmVBc3BlY3RSYXRpbz0ibm9uZSIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI%2BPGRlZnM%2BPGxpbmVhckdyYWRpZW50IGlkPSJnIiB4MT0iMCUiIHgyPSIwJSIgeTE9IjAlIiB5Mj0iMTAwJSI%2BPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iIzUzZWRkNiIvPjxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzI4YzliNyIvPjwvbGluZWFyR3JhZGllbnQ%2BPC9kZWZzPjxzdHlsZT50ZXh0e2ZvbnQ6NjAwIDQ0cHggLWFwcGxlLXN5c3RlbSxCbGlua01hY1N5c3RlbUZvbnQsJ1NlZ29lIFVJJyxSb2JvdG8sSGVsdmV0aWNhLEFyaWFsLHNhbnMtc2VyaWYsJ0FwcGxlIENvbG9yIEVtb2ppJywnU2Vnb2UgVUkgRW1vamknLCdTZWdvZSBVSSBTeW1ib2wnOy13ZWJraXQtdXNlci1zZWxlY3Q6bm9uZTt1c2VyLXNlbGVjdDpub25lfTwvc3R5bGU%2BPHJlY3Qgd2lkdGg9IjEwMCIgaGVpZ2h0PSIxMDAiIGZpbGw9InVybCgjZykiLz48dGV4dCB0ZXh0LWFuY2hvcj0ibWlkZGxlIiB4PSI1MCIgeT0iNjYiIGZpbGw9IiNmZmYiPkY8L3RleHQ%2BPC9zdmc%2B",
+        "page_kind": "channel",
+        "not_bot": true,
         "dead_streak": 0,
         "error_msg": null,
-        "checked_at": "2026-11-30T13:23:06.717648+00:00",
-        "last_ok_at": "2026-11-30T13:23:06.717648+00:00"
+        "checked_at": "2026-12-07T13:05:12.572379+00:00",
+        "last_ok_at": "2026-12-07T13:05:12.572379+00:00"
       },
       "tags": [
         "工具",
@@ -1522,20 +1522,20 @@
       "fetch": {
         "status": "ok",
         "http_code": 200,
-        "fetched_at": "2026-11-30T13:23:07.127236+00:00",
+        "fetched_at": "2026-12-07T13:05:12.865477+00:00",
         "title": "Telegram 抽奖助手",
         "description": "方便好用、公平公正的 Telegram 群组抽奖工具。\n抽奖活动导航 @Lottery_home\n抽奖活动索引 @cnLottery_123\n抽奖活动群组 @cnLottery_chat",
         "extra_raw": null,
         "monthly_users": null,
         "type": "bot",
         "is_verified": false,
-        "photo_url": "https://cdn1.telesco.pe/file/elIGyqIIkn5dryVivPHQkLWRUUMwPwpE-rRzc528GNWbqPm-rmyNwYqoAWaEZdekdurGIUQmGRxnaawaqEyrQpRMdt6aJGKYF_1IO5J-pdj5lF9y1f6WfCGW6gDYWeBbewxTEeToQd2Te8ayntlOu6E2pmkjsxK1nJ7wQVL59JvKbg3cNIo_1jgR68j27dwsZ-YHSiqsG0cOxlbl2kAucp-7-uT4x9B0im4SeHbEN6j5K_v9fqzaKU7oTHBlSKXz4UoJtN-OyPFq2PtR93lvw4Q2dD_Id2FQiTOKHE08mBUWfei5tGL7t34ZgXXV21go-M4MrXQygDqpcxJUEu495w.jpg",
+        "photo_url": "https://cdn1.telesco.pe/file/KX7zT8L_fzTJNhobFzx1cD_Tf6STM3hrCpZWLK-QhFF10zgRT73W2AQN1uoVyeX46zY2XS7CTokZxpVASAWlhZMJO0x0MSUrqjeij_zCtaIKM5tL4x0WuMst9Zf1Nf7NaCMBhrzHEzeZs9600GWwVttvv2VBomF_uUpHgN6R3yWs-sfaCD9o9VR9H4lzwvRToKR1304horWArz0gLnJVyvMMPPuiGFFymhd9wR4VKGvuTV_3alY6OhOxAA6e0QvpbGFlgiE29JMtAloOAyOdAf3th0dFY6cCyowtZgCkYLjMOUImLh5Z2jiCpQzeBaGySzDP8PAhCmBbnsaFj99a9w.jpg",
         "page_kind": "bot",
         "not_bot": false,
         "dead_streak": 0,
         "error_msg": null,
-        "checked_at": "2026-11-30T13:23:09.128237+00:00",
-        "last_ok_at": "2026-11-30T13:23:09.128237+00:00"
+        "checked_at": "2026-12-07T13:05:14.866516+00:00",
+        "last_ok_at": "2026-12-07T13:05:14.866516+00:00"
       },
       "tags": [
         "工具",
@@ -1556,20 +1556,20 @@
       "fetch": {
         "status": "ok",
         "http_code": 200,
-        "fetched_at": "2026-11-30T13:23:09.571299+00:00",
+        "fetched_at": "2026-12-07T13:05:15.161404+00:00",
         "title": "Google Translate",
         "description": "I'm Language Translator Bot.",
         "extra_raw": null,
         "monthly_users": null,
         "type": "bot",
         "is_verified": false,
-        "photo_url": "https://cdn4.telesco.pe/file/fLolAUERycENz9ZPLy4mX5oLzhsOCXaT0PJuwEtw60erHqmv7QIJnkSujUdM40VvsB1jptpd8uKi7-YfVteqEsl-9tIGleAQXBgqM_R2jUTc0iFORnArFGYZJJ5Vj4eseD6B6Ga9Y_mKCDqilPPZWDkk0Prt53opOZM1GKWJxHMxiGlPjB-K02ELgtEuxVlcMDqAQEMbQ4lyS6GfegpDP-CvlzxoFxY6_Peunr6ozmD7JmK4w68j7CWS3CvjDE5UQaGXW7NascutBDD72lfxbTWC6mTKFr7Fx7smy7CpkwH4qIan_SC3eX2N4lV0YdmtSd6-ygPEiiAbcOicTHOGkQ.jpg",
+        "photo_url": "https://cdn4.telesco.pe/file/WP3697wEKYdzYDYH75CfVrs7R6ToZo8E-7F7Nd-7KgfhrehwJjxQIbAVwaxVstwhJxrm8Ozfhp8KC3nrNz5xf0fUtmyIz6TxRh8xhSvV52rqLAdRlsP83GQg8yW8WtE338ZiH46wnloeh7y-xx10WRupzOcTwxx2om2YuvXDVoV546NFtlxA2ojvKlCCLFO-rtkt1aW1Nk_MQZtuJSXHBvZKOQaj0UAFKjFSCU-QqVXKABwHtl6xJTpIFBaI5GAhsPQ5HMxNSNFMcxnRxvtgeOY7muBxa56exIYUAJ3uQn4vYDqm_5mb-GpgW32HN6hQhaIXQMHMY-y8iH7I96w9SQ.jpg",
         "page_kind": "bot",
         "not_bot": false,
         "dead_streak": 0,
         "error_msg": null,
-        "checked_at": "2026-11-30T13:23:11.572251+00:00",
-        "last_ok_at": "2026-11-30T13:23:11.572251+00:00"
+        "checked_at": "2026-12-07T13:05:17.162381+00:00",
+        "last_ok_at": "2026-12-07T13:05:17.162381+00:00"
       },
       "tags": [
         "翻译",
@@ -1588,20 +1588,20 @@
       "fetch": {
         "status": "ok",
         "http_code": 200,
-        "fetched_at": "2026-11-30T13:23:12.006786+00:00",
+        "fetched_at": "2026-12-07T13:05:17.452674+00:00",
         "title": "Yandex Translate",
         "description": "I can translate your messeges to any language. You can talk to new people from all around the world!",
-        "extra_raw": "41 587 monthly users",
-        "monthly_users": 41587,
+        "extra_raw": "42 436 monthly users",
+        "monthly_users": 42436,
         "type": "bot",
         "is_verified": false,
-        "photo_url": "https://cdn4.telesco.pe/file/PbPJFy7A1m5DTLlYswZx70aeKxcZM3RMzZ1AF-XOg0JipWIuDqBBZUewNGi3OPnpH1EehUtTOHqjf_wyXquQy7p1pnGpTXhcyPxvHN5brqMApo3-PW5m78mtWtMsYSnQiT1HZz0q_r-j4tP1D7PW_fmpzGLWH5FM9kj_lT34B1_rjMpfCK27PWM_DgU8qgmCgOksx6zLIZB3_3C3UZqCwIuY1YIVH-WjuiVWNBVde59rDj2IBBLuzNM8uHbXC14nsmhgGqM-ZbDbgP-hZl8ywWkipBXp7PnkbF91CIMzSVGgt3mQ0vb8ahp4hombDtGqbL9A-zZI8VFeSI-8Vb_Zvw.jpg",
+        "photo_url": "https://cdn4.telesco.pe/file/qQ7AKRgjBN1kWJxt1daO3cwmxGorct6UhrrCn2Q8Rz1BCrCam5tKYKFAM7YmeN7-AG40Py3S5pCpYtAJcF6zXtNiIRmNpFI9k_OUTQOSan8cIEUh0nBrlyaDEOxyK52AAvvtXqaJVYJq3lf8fki5yB4EwzaZj9Y1sb2sf5EoQ43llccCyRhCMi0b0N1mYq0sbJrGiaTLE3C2GfO-CdPD7O0N3RMWl9w2qyJlc7YleekNhK-vyyJjMvOpLthFj0JP1De9rubis1QyjAoWYjg8fPBhmniGAi_2neTDb_TK8mSqPBm7A04lMbhOj0YTXh8TQPLbiCbUdaDVEglWQx7dRA.jpg",
         "page_kind": "bot",
         "not_bot": false,
         "dead_streak": 0,
         "error_msg": null,
-        "checked_at": "2026-11-30T13:23:14.007771+00:00",
-        "last_ok_at": "2026-11-30T13:23:14.007771+00:00"
+        "checked_at": "2026-12-07T13:05:19.453780+00:00",
+        "last_ok_at": "2026-12-07T13:05:19.453780+00:00"
       },
       "tags": [
         "翻译",
@@ -1620,20 +1620,20 @@
       "fetch": {
         "status": "ok",
         "http_code": 200,
-        "fetched_at": "2026-11-30T13:23:14.761832+00:00",
+        "fetched_at": "2026-12-07T13:05:19.747342+00:00",
         "title": "Translator",
         "description": "@tgtrns | Translates messages in group chats. Support: @Dubzer 🦈",
-        "extra_raw": "25 848 monthly users",
-        "monthly_users": 25848,
+        "extra_raw": "25 339 monthly users",
+        "monthly_users": 25339,
         "type": "bot",
         "is_verified": false,
-        "photo_url": "https://cdn4.telesco.pe/file/pxzR6WEhruSjOGJu2L_Ihx4ANgWW9PNkegs_BpjcL449_54SafaB5S3SYEmVOc6kB8qYGnAWKHU8A1Zzo-zbotQs33M2Bq2GARNyl53CQegKPnskx5Uozaz2EaTz8PUnYfBzBv6kLSif6QhEnyrXU-ohOTiy1ThReOMMPC4hbwi6Yv0TFkCCYd17_nULhOe6IuHdu9SbJCTRkI2OWHEZspyivRBiGnoqPio-V_XEQllUVqFTEHMI7MJO-Pdfz58dErOqUROfLJrlPkKlteuy6CEZTAlz7Ymmgh8CpWaPYhVdcpzMZBb0iyrQNZ2d-XWWHuU4qcdIKdfja06UzI9cOg.jpg",
+        "photo_url": "https://cdn4.telesco.pe/file/iq2Z47ZNO0OciE9XGB-v3lnec_ri10bPjthEGPucEP_sJrEvuMSA-S9Ny5zrNFP_NTtv9VVMfYiD8qBOv4lTE0d4zt5RAjHyw5cHXpdHYtqQbmgeaMKICb0Mrh-n--IwxaZXJrLorCAa7wapVG67zL9W1yKyMupiIMswDkAB0il1aDx3f_C21Ygoao4upMdcAeXAWkc_5budFmuNh2uk7niNNOB2zl5wlaMh55Bzv_L_XDULsZBn9p5A7pPFbZqcUrT3jH3KlQTdSyMvyJIuRzf_WbB4lHSm0sw63c41dcFxkJbXc5XrT6uHEhliaL-4BQg7K78wQma7jzdUGdx0Qg.jpg",
         "page_kind": "bot",
         "not_bot": false,
         "dead_streak": 0,
         "error_msg": null,
-        "checked_at": "2026-11-30T13:23:16.762893+00:00",
-        "last_ok_at": "2026-11-30T13:23:16.762893+00:00"
+        "checked_at": "2026-12-07T13:05:21.748322+00:00",
+        "last_ok_at": "2026-12-07T13:05:21.748322+00:00"
       },
       "tags": [
         "翻译",
@@ -1653,20 +1653,20 @@
       "fetch": {
         "status": "ok",
         "http_code": 200,
-        "fetched_at": "2026-11-30T13:23:17.176305+00:00",
-        "title": "TransChat - AI Translate",
-        "description": "Group chat bot based on AI that translates dozens of languages!\nTelegram中最好的翻译机器人！\n💁 @momomo620 📢 @bitbear_channel",
-        "extra_raw": null,
-        "monthly_users": null,
-        "type": "bot",
+        "fetched_at": "2026-12-07T13:05:22.045860+00:00",
+        "title": "transchat_bot",
+        "description": null,
+        "extra_raw": "3 subscribers",
+        "monthly_users": 3,
+        "type": "channel",
         "is_verified": false,
-        "photo_url": "https://cdn5.telesco.pe/file/VlYq2-0N18-3CgoerwTYaf35xPFRsv9rm3FRmCKpLsMhrA-UlzdlTnqu31Ubj7t4IX-0NjcfikHwy0g_R-CJXaHMe0W-ckYzW_Lguit91EdmBbgF27SQESPiQaxQ8m0dVeDOnUllWWx7AU3TDalvKMANReFbUIZCzu3LI3fhZHgDua-ySWI6izPn3udE2XGvBYci1hZ6VUji62uaXLo8O3NtqpR2mMAdPSsQLZkwtLFpf8Ny-Wd-wZ2InUN4S3YaOp-xGDl5XVso5sVFEmv91jSLB5oBacPOWPa1UeOXToTESZMvlxhwBkDQWX2edrEYiHGvZ7RMLhpnuRQ2uHaDpg.jpg",
-        "page_kind": "bot",
-        "not_bot": false,
+        "photo_url": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzIwIiBoZWlnaHQ9IjMyMCIgcHJlc2VydmVBc3BlY3RSYXRpbz0ibm9uZSIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI%2BPGRlZnM%2BPGxpbmVhckdyYWRpZW50IGlkPSJnIiB4MT0iMCUiIHgyPSIwJSIgeTE9IjAlIiB5Mj0iMTAwJSI%2BPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iIzgyYjFmZiIvPjxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzY2NWZmZiIvPjwvbGluZWFyR3JhZGllbnQ%2BPC9kZWZzPjxzdHlsZT50ZXh0e2ZvbnQ6NjAwIDQ0cHggLWFwcGxlLXN5c3RlbSxCbGlua01hY1N5c3RlbUZvbnQsJ1NlZ29lIFVJJyxSb2JvdG8sSGVsdmV0aWNhLEFyaWFsLHNhbnMtc2VyaWYsJ0FwcGxlIENvbG9yIEVtb2ppJywnU2Vnb2UgVUkgRW1vamknLCdTZWdvZSBVSSBTeW1ib2wnOy13ZWJraXQtdXNlci1zZWxlY3Q6bm9uZTt1c2VyLXNlbGVjdDpub25lfTwvc3R5bGU%2BPHJlY3Qgd2lkdGg9IjEwMCIgaGVpZ2h0PSIxMDAiIGZpbGw9InVybCgjZykiLz48dGV4dCB0ZXh0LWFuY2hvcj0ibWlkZGxlIiB4PSI1MCIgeT0iNjYiIGZpbGw9IiNmZmYiPlQ8L3RleHQ%2BPC9zdmc%2B",
+        "page_kind": "channel",
+        "not_bot": true,
         "dead_streak": 0,
         "error_msg": null,
-        "checked_at": "2026-11-30T13:23:19.177369+00:00",
-        "last_ok_at": "2026-11-30T13:23:19.177369+00:00"
+        "checked_at": "2026-12-07T13:05:24.046942+00:00",
+        "last_ok_at": "2026-12-07T13:05:24.046942+00:00"
       },
       "tags": [
         "翻译",
@@ -1685,20 +1685,20 @@
       "fetch": {
         "status": "ok",
         "http_code": 200,
-        "fetched_at": "2026-11-30T13:23:19.744690+00:00",
+        "fetched_at": "2026-12-07T13:05:24.349500+00:00",
         "title": "打卡机器人 免费版",
         "description": "本机器人为打卡机器人免费共享版，供体验使用。功能：打卡、考勤、签到、报到、报备。\n\n私聊机器人可获得详细帮助说明。\n\n如需定制独享版，以解锁更多功能，并获取更高可靠性和稳定性，则请联系： ttjdaka.com",
-        "extra_raw": "21 232 monthly users",
-        "monthly_users": 21232,
+        "extra_raw": "20 740 monthly users",
+        "monthly_users": 20740,
         "type": "bot",
         "is_verified": false,
-        "photo_url": "https://cdn5.telesco.pe/file/co64dUSCwno5US8E6idEtT8MO5rFpPPAFSJVuu2IfrJOk1l8CrATT_FNmQjxIo_a_cEXe6lG5PxvCK3-rXsG9JYZmNik0SGoKvupDqT9FSwkGryyn4mEuS9v7yQaOOXMOiJtAaN0LAyDeRk4wrxXKX82uGZ_-JcAds12TB81a4t1ox585-YCPFEJU-5_smm2MX94W2fMpIZmUEAmk6ADRuvBqAt8-TS7UqkDfYDOs4fAI--NHNkH8tHdTQw2UrgXO57puzFjynhK5jlKT2OnnLQNu7UWO8hxk3hkK-3xAIqbVPhQOdx2OKd379OCCmpo5F7BQyvUIJF4PmbKoZjpOA.jpg",
+        "photo_url": "https://cdn5.telesco.pe/file/ZFTQ5dhcw94SG_Z71P289zSy0_7ptIpjBsFkwyw5JjPC4rI5LH2S-tG6CouXuQ8k8tot5Xe4Sdrrb6EXLm55gCeIa4Kv0PIWjlqJ3-HNp5jQraWKufUCNNTpsns99RWUNGFGofFFhQXkoto_gZGG4GssFe2Nx4s8iacws5XA_Jm5QzH0bmc47fW3ig8330yhpPv8WczbD5JdSXAZ9qoQNrsKCiBLZ7V3iE7ZaklHvRi3X4wWng27dkNi3gHUdvudlkogU4XM4mP-jX2PX9GNqpReNe5bIJ2gLm_xIM2rlamV9BCeVqrjaknkovX4C7kBpi5kZxqBj-cgD1n6CAwv2g.jpg",
         "page_kind": "bot",
         "not_bot": false,
         "dead_streak": 0,
         "error_msg": null,
-        "checked_at": "2026-11-30T13:23:21.745720+00:00",
-        "last_ok_at": "2026-11-30T13:23:21.745720+00:00"
+        "checked_at": "2026-12-07T13:05:26.350616+00:00",
+        "last_ok_at": "2026-12-07T13:05:26.350616+00:00"
       },
       "tags": [
         "签到",
@@ -1729,8 +1729,8 @@
         "not_bot": false,
         "dead_streak": 0,
         "error_msg": null,
-        "checked_at": "2026-11-30T13:23:24.167901+00:00",
-        "last_ok_at": "2026-11-30T13:23:24.167901+00:00"
+        "checked_at": "2026-12-07T13:05:28.644155+00:00",
+        "last_ok_at": "2026-12-07T13:05:28.644155+00:00"
       },
       "tags": [
         "签到",
@@ -1749,20 +1749,20 @@
       "fetch": {
         "status": "ok",
         "http_code": 200,
-        "fetched_at": "2026-11-30T13:23:24.595511+00:00",
+        "fetched_at": "2026-12-07T13:05:28.932447+00:00",
         "title": "Group Attendance Bot",
         "description": "Attendance checker bot from @KeralagramChannel.\n\nSubscribe to @GroupAttendanceUpdates for updates",
         "extra_raw": null,
         "monthly_users": null,
         "type": "bot",
         "is_verified": false,
-        "photo_url": "https://cdn5.telesco.pe/file/efwohPWg3ikcYMTIi__vKZAlaNOuZ7dlPa8CWpXZHw8CZRxkuzTpo5sLhhxZlvdbPH9Y1eW_8wBexM8LQo10cHcm5I8B_hAvMNd2cS7BfIP_dnXbcVohEkrg8iiEdisYbzDz8GEcOaJIJBPMVEZxz8qJE32gGexu_9mUtY1hpt2kGeKHmsxX8A2DJnBu5J-MD12_a6YeFKowSZ4pDJCbhxSat4NRzDJW0_Mq0D0bxhVv8H0HGDcDO9kJGhry6sl43PgjVDSQdoW8NDC5H6_s81RgX_9867ddkVhtqT6WJanv86e6Ods3u-BIifGK7nf8SyGW256MT4fbjCqrkzOfsw.jpg",
+        "photo_url": "https://cdn5.telesco.pe/file/ETE3QLmwIlt3NV2UvkZPPs-xyx5DDVPTK73pvODY3Z_5KBZL_nJSg6u6oZUUW0ev3lxA9t8j1Dm4HwW7A05dPNoSNVp35yIpnOHEfjDaaBDLiMzQty87yMlzDkdjkcEh25sNUc8exSG4fUXiOATA8C0NE8d4KFxjLr1r_eIgmvuNXYRteQ35qogp4gTQGkR_avVfVYkn5InEwKMISffuvyzSkQTK4A_wpIp84Q5WHcpBB0PuOKa5Akq34bZKMvCRLldYNkcpEfp_49Nb0X9AfDChxl1khbHTG7pv1rwCUEHjtLFN8nXONOUBrzlZY2VrS4Y98OaTU9DK9Nbg7Tf5OA.jpg",
         "page_kind": "bot",
         "not_bot": false,
         "dead_streak": 0,
         "error_msg": null,
-        "checked_at": "2026-11-30T13:23:26.596509+00:00",
-        "last_ok_at": "2026-11-30T13:23:26.596509+00:00"
+        "checked_at": "2026-12-07T13:05:30.933518+00:00",
+        "last_ok_at": "2026-12-07T13:05:30.933518+00:00"
       },
       "tags": [
         "签到",
@@ -1794,8 +1794,8 @@
         "not_bot": false,
         "dead_streak": 0,
         "error_msg": null,
-        "checked_at": "2026-11-30T13:23:29.011210+00:00",
-        "last_ok_at": "2026-11-30T13:23:29.011210+00:00"
+        "checked_at": "2026-12-07T13:05:33.227344+00:00",
+        "last_ok_at": "2026-12-07T13:05:33.227344+00:00"
       },
       "tags": [
         "签到",
@@ -1814,20 +1814,20 @@
       "fetch": {
         "status": "ok",
         "http_code": 200,
-        "fetched_at": "2026-11-30T13:23:29.428698+00:00",
+        "fetched_at": "2026-12-07T13:05:33.523943+00:00",
         "title": "Post Bot",
         "description": "⚡️ Ultimate post builder. Templates, inline buttons, premium emojis, one-click sending to any chat!\n@dostoyno by g.media",
-        "extra_raw": "1 213 292 monthly users",
-        "monthly_users": 1213292,
+        "extra_raw": "1 004 951 monthly users",
+        "monthly_users": 1004951,
         "type": "bot",
         "is_verified": false,
-        "photo_url": "https://cdn4.telesco.pe/file/RGVvMCfmNmqRJSQ593SG9s9yJqkvqKYKwrgY00Wt6YnoKhrtddVj_phPdZe3s47iar9g5B1c2kpnjOnjwx6UgZVKYmDlE_AaLiQacz2RQ5domgrWmBKa7oD_F94EqvitCvQXO_zQgTNBq_vmMf3--vAL1pcV3LNQpVvDOA4-fI9m66Q-cKeCPyQx55bHYjPnt3rClSEbGSG7xG6mi70EllQPPKJZOlyzdazVOUUQJGAu4N4UnDBa-Ny28PIQHPNFiDOaUV1XvJ_yig_DGwJwMmx7ZlzjlI5TF3oHZZZk0iJOFszL17rg6j07bylvuv83ARegNyqQcVn8XHCXQ-qsKA.jpg",
+        "photo_url": "https://cdn4.telesco.pe/file/AQIhZA1OZALzrw6HlsEHYy10O8yF2d5q40CF4bFJ1g_GHKgCNWexm29MQJ6bI84o8N68u1qj3BHvntbDP3jR15dZfkUkxVn2PvXs84BVOK7sQeeF1oZHl8qanqTD6x6aP01T9ZeRiVOR7Mr9sj2T9NlR1iwby1KE8tODSOal9fPkHPKal6RcuhGp-aldyL2mNNyhLAkYLS_TXWxMvZdDzMRjjfQ47xoPnPSQIG7tdtMSHT0c4P2lhH777OChrrqHMA9rgq4VNNyCRf35zkBcI4W1Xkj68AxDituEcCr5gmU-VroI5kLUBaqUCcKUzfBxwwel7rozTAR4wgSxOcLRAQ.jpg",
         "page_kind": "bot",
         "not_bot": false,
         "dead_streak": 0,
         "error_msg": null,
-        "checked_at": "2026-11-30T13:23:31.429703+00:00",
-        "last_ok_at": "2026-11-30T13:23:31.429703+00:00"
+        "checked_at": "2026-12-07T13:05:35.525029+00:00",
+        "last_ok_at": "2026-12-07T13:05:35.525029+00:00"
       },
       "tags": [
         "频道",
@@ -1846,20 +1846,20 @@
       "fetch": {
         "status": "ok",
         "http_code": 200,
-        "fetched_at": "2026-11-30T13:23:31.848394+00:00",
+        "fetched_at": "2026-12-07T13:05:35.816681+00:00",
         "title": "TelepostBot",
         "description": "Панель управления: app.telepost.me/login\n\nОфициальный блог - @telepost_blog\n\nТехподдержка @TelepostSupport",
-        "extra_raw": "550 921 monthly users",
-        "monthly_users": 550921,
+        "extra_raw": "581 579 monthly users",
+        "monthly_users": 581579,
         "type": "bot",
         "is_verified": false,
-        "photo_url": "https://cdn4.telesco.pe/file/ULemNjZ0DT0nrLDfCQsxP2bS28t_79aQiokWGQJeLia2mXNYMfW4Eu1QO8AJN413P9vUPkL2gnAtWzX9IeSwfoOUvEDOxQjlD5KlYdhyeBmZXL3fLickjH-TrXFCErm6ChyMFF8ugbQBZt1tEKmBOzkF7GEkqHSq-VmNSYxX9_qTmYErK88kFDe22RLsGF1ZhIDwCfvoayydpdaTIPwEbPbo3PHIRuJ7Lz-_P02S9RiXYrUAZP910Lg1OoFl2I5P5B8FAGgcn5y1nZ6WKYNuIlJI2ZD05XGgptOT3kgGXrbA2yqcCaxI4xLfZy3uS49GcK52h6_Eiw-WZW6cA7JzuQ.jpg",
+        "photo_url": "https://cdn4.telesco.pe/file/myz5D562i8RCWAIRZ0VNa06tjyec_un-K7DXx6ZQilP5IMG9REer67HUCA8nSFWrsD2-5t-1LlZYDB9lQv7B8zMHWAtKOSyg8203noqSuYwC3bosHUBaiLyYC88zP60kB4wgmdm0LHo_3fPKiBJZKqhi2l5wCPfuuxbIzNGuhgZKjM7nfAytGhCHR34682g9oVQlJ8ROtcsO2CgmNrXMeahLqKK3TCSkKu6K2IvL3C9YhrbKS2Lui-6IvsZxHVPCz_Z50cbkS8VzDvBqDgQ-Q5wnZu-fnhuSqU6_Yx0Ue8uyErz_y7apmiOsXgW8REJrO5fOmqkkGmy5e6o9NXnx0w.jpg",
         "page_kind": "bot",
         "not_bot": false,
         "dead_streak": 0,
         "error_msg": null,
-        "checked_at": "2026-11-30T13:23:33.849418+00:00",
-        "last_ok_at": "2026-11-30T13:23:33.849418+00:00"
+        "checked_at": "2026-12-07T13:05:37.817636+00:00",
+        "last_ok_at": "2026-12-07T13:05:37.817636+00:00"
       },
       "tags": [
         "频道",
@@ -1878,20 +1878,20 @@
       "fetch": {
         "status": "ok",
         "http_code": 200,
-        "fetched_at": "2026-11-30T13:23:34.269379+00:00",
+        "fetched_at": "2026-12-07T13:05:38.131648+00:00",
         "title": "Channel Help",
         "description": "Most complete channel bot: post with buttons and PREMIUM EMOJI, welcome message, recurring posts, join filters and more!",
-        "extra_raw": "2 227 712 monthly users",
-        "monthly_users": 2227712,
+        "extra_raw": "2 117 521 monthly users",
+        "monthly_users": 2117521,
         "type": "bot",
         "is_verified": false,
-        "photo_url": "https://cdn4.telesco.pe/file/hOIUifv5K_OoNMA9QUsrQL7If0J3Zv_hSpitYL5kCZMtak2hU8CfdM5SEj4cTFrhXMflywvZPHaPPy-nRey42dLOs_UdYiQ1V4JQ99LvubI8rniNlSvvOMIpSgLEeS1Aa-Fxl_VmA751CJWryiC4YS5P8ZP-OaI8IU8WNZftCkIU3qYN4Miww93udOcRJNi_1yxU79gi_4gYbbRbug9TFqJbBK8wH1F2EUPYMQEyhssoxzvHhHlOL3LJVgB_PlPFIMkjtfHKDGIHJ2oYVJ7F2HKKCU4_-yXxF4tOz5IxZy1GegaoYUkJEWv6KcWez7olF8Om9ym-dpWoLy88SMaKXA.jpg",
+        "photo_url": "https://cdn4.telesco.pe/file/nsOoOjd88J-bC5p7YQjwGwifoSzRLcBYaUDGZGmsW1rEt8rEAQ3nunUN_S2NAQyB5bSj4CD1YQEKfsFwcYxIGtRHz2LKr1pmUOTIG7vvfJd911BYEOUYTU0wcrBRPnaTcI-3Mz93oL7_OczhEYmVytA2c8oeFq84rFoO6TFuOkTCQJ5P3Cew24Gh75Z6i42xbGqx9UI82PCwqJfEujHOOEyBBR6hu0-SIp1RTs5lktdkiI4QGP2_23JuWP7QrJfpYLBIllNan6SDmcv9SW3h31GpUzyi4J3LfsaB41JJvzTg1Zn0RzIHy2bfnpzaDcvI_1inqzqRLOD36X3XS_Pwtg.jpg",
         "page_kind": "bot",
         "not_bot": false,
         "dead_streak": 0,
         "error_msg": null,
-        "checked_at": "2026-11-30T13:23:36.270403+00:00",
-        "last_ok_at": "2026-11-30T13:23:36.270403+00:00"
+        "checked_at": "2026-12-07T13:05:40.132610+00:00",
+        "last_ok_at": "2026-12-07T13:05:40.132610+00:00"
       },
       "tags": [
         "频道",
@@ -1910,20 +1910,20 @@
       "fetch": {
         "status": "ok",
         "http_code": 200,
-        "fetched_at": "2026-11-30T13:23:36.681512+00:00",
+        "fetched_at": "2026-12-07T13:05:40.426665+00:00",
         "title": "Auto Forward Bot ⚡️",
         "description": null,
         "extra_raw": null,
         "monthly_users": null,
         "type": "bot",
         "is_verified": false,
-        "photo_url": "https://cdn5.telesco.pe/file/E7JFa75o60Htld5Jdz_3s8_wUtza-rTR_YgEDorr_J31ffEqMHWaVJ9D-mAsntOSmeOA2ma99lUus-JRUcYp-5FGSVMqlKzCL8OYtFeULp291JB_RKw0o3p1xnVLmLcmR4Mcz3HT09m-VfBSPTGaTmyHgtKrCPV-VcyFZNpNvPWeGMCR9RhD8o51y5KPTlcDXKvxQJ2SzvNOku6gcTddwpt7rAApepkIwZgsveWq7Bd-G5anve0ztzYhCLPJ3oxQqufyLbUYk3IdLxaQH9sSpwaun4HAFjOacOyXZbj7NpawPZxFRhQhE-xUM_-wKuyR1mlRT7SIKHJjkK0tpTEw3w.jpg",
+        "photo_url": "https://cdn5.telesco.pe/file/BXIQlEVnmBS6kGZQDH_v2QxvB205QvhVp603GMlrzltMg2EAgwW3KGiKEeaqRrwctXrViMjxL9pOz0EXdt88-NkEFuMyZVyJGCQUliIGtjtgtq3xCouwWocbsBHiQ5nW2vHfUB5IefXXW0NqXM-HSGDERgnNNhove6X3sllpaHZ-v5ah_LuIrExAvXSI8IymaMdSaMLPCEeRP1zu3jxe3kkoOdxfx-0_P7rXMR3hr8ZadLZ7GmELy5U_cAqeefqAadYK77WzygU42isngscifM3JJaHnLR8RPyIsu5G4qN1zfDTiB-IjTRntQdk63kJoBWmSsKwNQj3b8Ir7FtKQqw.jpg",
         "page_kind": "bot",
         "not_bot": false,
         "dead_streak": 0,
         "error_msg": null,
-        "checked_at": "2026-11-30T13:23:38.682557+00:00",
-        "last_ok_at": "2026-11-30T13:23:38.682557+00:00"
+        "checked_at": "2026-12-07T13:05:42.427679+00:00",
+        "last_ok_at": "2026-12-07T13:05:42.427679+00:00"
       },
       "tags": [
         "频道",
@@ -1942,20 +1942,20 @@
       "fetch": {
         "status": "ok",
         "http_code": 200,
-        "fetched_at": "2026-11-30T13:23:39.095033+00:00",
+        "fetched_at": "2026-12-07T13:05:42.721540+00:00",
         "title": "Quiz Bot",
         "description": "Create a quiz with several multiple choice questions and test your friends.",
-        "extra_raw": "1 577 141 monthly users",
-        "monthly_users": 1577141,
+        "extra_raw": "1 545 896 monthly users",
+        "monthly_users": 1545896,
         "type": "bot",
         "is_verified": true,
-        "photo_url": "https://cdn4.telesco.pe/file/vshRsd-Hi4AB7D_LbuARJbFWOnqnpCaL2x5RZGfseeJFfy9He2W62Ro6KWMKnXBxwVxBdWrsjO3Cgy--wD0lg1iLgpDUVT16pT2wK5q7XHwY0Gm4YZaQdMP6i86bnDgUdNg1-HjeyBPt7grvn8pKD4-eoZ1pzP-fNPRerhzfsZY07avY3hV_BLByHsFmrrQhkQQyRWZXVNqTkAkDg3mNhENg2Vy00OWXJ_DUTM0eNYHjJVNzjCMziNjVy9ffD7ZYgp9gYl9iLkn0crOdT94pXUVy7fnci5uulAoZCkJPCx8GuQW9wRmqSOf1fjHSiMSbBbzmaMIiS5IjjraukgE8mw.jpg",
+        "photo_url": "https://cdn4.telesco.pe/file/cdmCBEfg6xholEqs0dVjVSNgRkiQpMp094QzziXvwmU1UgZ62kFNUZIVeYg7O4UILfMqxpG5EANUj0Bi5MoXXo1o_qVtJU5ydcnWvHL9JKW4rPJgZKYHdwEtzVSflucTkt5lp6X-Kp07wMIy3YCvvtSr3aWPDm44A-Yr2HU5ERQkTN-bpETKNkDs4Wv89WxcP7ygRpnhh6D8NbNokZg56CBf3gVQwQ8PciK3XITG0LzpPbG-tP31n5_wSct51U_4Y_P3yiMCMYopGwjOPnbn62HiOU5kFbwn9lTGXtR7Ahqzii13KgacL6xHWL9W143UKA083EvVMp2Ns39dcQd_qQ.jpg",
         "page_kind": "bot",
         "not_bot": false,
         "dead_streak": 0,
         "error_msg": null,
-        "checked_at": "2026-11-30T13:23:41.096062+00:00",
-        "last_ok_at": "2026-11-30T13:23:41.096062+00:00"
+        "checked_at": "2026-12-07T13:05:44.722590+00:00",
+        "last_ok_at": "2026-12-07T13:05:44.722590+00:00"
       },
       "tags": [
         "游戏",
@@ -1974,20 +1974,20 @@
       "fetch": {
         "status": "ok",
         "http_code": 200,
-        "fetched_at": "2026-11-30T13:23:41.508406+00:00",
+        "fetched_at": "2026-12-07T13:05:45.014028+00:00",
         "title": "Gamee",
         "description": "🎮 The biggest gaming platform on Telegram! 🔥\nJoin the community 👉 @gameechannel\nPerks, giveaways, airdrops &amp; more 🎁 🎉💵",
-        "extra_raw": "253 656 monthly users",
-        "monthly_users": 253656,
+        "extra_raw": "255 172 monthly users",
+        "monthly_users": 255172,
         "type": "bot",
         "is_verified": true,
-        "photo_url": "https://cdn4.telesco.pe/file/OglKpb7ysfnrNAdAqKxRaaHT68G3_F8UcyAsUeK0lX0v9jormySKhkdztqN8btK_xxydJsHR48RWQs_z3mT1fUuBJEGSe_SIVXFcLwT_X52Z0aIAFkvyOAAVrGzU1Th0YqFzCtLekeRUmc0d9UTzaz6559R82KK3z39my5-rJvsG233mnprAcz22nZoKdnU3pLA8hLFE4feU52OQnJUvD7-l91SP96WvXwe8lm3-XDUB4bDU0GkUTn9-EoPitYiA2Kz4W-xbmdPsCJ-_C6sqUKks_UfQiPoN7CXkU02o7lBTDUel6Q_NY_eY53aI5vX3FPM2LIZ_b9BRs1LamspU-A.jpg",
+        "photo_url": "https://cdn4.telesco.pe/file/I6WJZM_QE9ZVCBwco0_U5MgOp1YI1r1ed37GInOoqKOMQE1Fd5WaR8WGX-thU7JSVupvRtskinnf1iGgW_-WTU9litLoHt8oNdfpDn2tlXzqGs14_Mcye_Qi3971818OHCQ1JTQxFOWlsHlBF4btZ_d_FI1UVKUdNhmqMdpmfsbvgfl4pBoTEHVVGAcbiW0UJ1PqXfFXzuKcrzCeouovlVSEUHWZ22vfJEpbIjrNZykndEYmHamKJyi2Fv2lbLDun0uViUy7a7gAv1VhczVhz6mTuvJe7Zg8WCCSIOlpz8dpxEMJUfM5goDlEKPuw6xzu_cDJ4AOsyJxe2DY4pDV3A.jpg",
         "page_kind": "bot",
         "not_bot": false,
         "dead_streak": 0,
         "error_msg": null,
-        "checked_at": "2026-11-30T13:23:43.509426+00:00",
-        "last_ok_at": "2026-11-30T13:23:43.509426+00:00"
+        "checked_at": "2026-12-07T13:05:47.015029+00:00",
+        "last_ok_at": "2026-12-07T13:05:47.015029+00:00"
       },
       "tags": [
         "游戏",
@@ -2006,20 +2006,20 @@
       "fetch": {
         "status": "ok",
         "http_code": 200,
-        "fetched_at": "2026-11-30T13:23:43.921438+00:00",
+        "fetched_at": "2026-12-07T13:05:47.304090+00:00",
         "title": "GameBot",
         "description": "I'm a demo bot for the Telegram Gaming Platform. I can get you a few fun sample games to play.",
-        "extra_raw": "176 986 monthly users",
-        "monthly_users": 176986,
+        "extra_raw": "178 396 monthly users",
+        "monthly_users": 178396,
         "type": "bot",
         "is_verified": true,
-        "photo_url": "https://cdn4.telesco.pe/file/bcNpQlEfyj47gnbCiRazT4pXJJjlBSPCh5PHgSd4uHzXWn4i0h8TIjAtYWGvpn6YdF10uGXwj1FMtQoR5biBhqgaDHtObh6u_Rgz77KQYiiw2Kbn1c1aOreGlP7PSIvPSlPuxfn4KZYczt7g9Kgwj-BULb1uX-pK28BNQmCEynjPwxdq83L0CdKiEVI_NXvOqLsg6b_qazoi1i_y-j8MWrdYpBbufxcli0VktX8aVvL8iVhKibR6DEUylM8zFVrsQni2aUFRAm0v3BhJimbbcKB5XjRfR2AdV74JeC-QlMdelw45od5L0Y87G4j2C5FNrxDl8-0I_3oyFh7E3VX7qg.jpg",
+        "photo_url": "https://cdn4.telesco.pe/file/rsmz1ixavLzEM2Q5AgCW-3pwIqzDWBSGRq1G_VrT6Kv07f3w9d9e2TcyADoh02ssls7j4_nnhNi5WhOqwGyvjYbVsF2XjDDTr_2o2e0pI1TEUEG4zAYefszzftzu2GENR1EFfrStbvUlZ3UX6eQLYH5rLJO2OWUMXphDBbjwoe5XqjbJ-9O3lbg7Yv1iQEEreqL9xTJwoX2e6f5QlzppmTojQl39L4yIp-6bRRgOkcvOy5JAp2R6DiFaT5U5mLlpiuFnKY03FfgI7a1cKk_ZDbVHjj6Ass9bgOWYvJhf62J-9XPX7sjmUMgXz-8u0oYQl9sLDDqyZXM4XxuLMMHohg.jpg",
         "page_kind": "bot",
         "not_bot": false,
         "dead_streak": 0,
         "error_msg": null,
-        "checked_at": "2026-11-30T13:23:45.922422+00:00",
-        "last_ok_at": "2026-11-30T13:23:45.922422+00:00"
+        "checked_at": "2026-12-07T13:05:49.305088+00:00",
+        "last_ok_at": "2026-12-07T13:05:49.305088+00:00"
       },
       "tags": [
         "游戏",
@@ -2038,20 +2038,20 @@
       "fetch": {
         "status": "ok",
         "http_code": 200,
-        "fetched_at": "2026-11-30T13:23:46.333110+00:00",
+        "fetched_at": "2026-12-07T13:05:49.607140+00:00",
         "title": "Inline Games 🎲",
         "description": "I'm just a simple bot that uses inline keyboards to provide some entertainment.",
         "extra_raw": null,
         "monthly_users": null,
         "type": "bot",
         "is_verified": false,
-        "photo_url": "https://cdn4.telesco.pe/file/i8DMjEF_RzboVm9g41M7Soi7fe0fpbdCG6hhUVkyorQcS7WgI-N4rpgVJm4-ahtqQZOnOo0BhZ1yo4pNQSc87NkohyQ7IqSPxc9yTIY9YHmSH5u46pNZEdMI2TCLWvGIQKNf-dwUkwaASEJ8D7SKQZlqO1tTHA6cUPid9vSjpOIEp3fzqb-2EVvszCReGgOo3A4WFUE-abRSh4CxXuwqEzZKsdo8JTNd544n-TtvfWaJ4e-abJQSfAsAqjy28aUHSEGiS9uu2GykOGFks9APfVhnjbIhrdx6fXdBofH6WNF5fEhA3NM5G80CJhRGydwGs4TlpYEzeSslMlJdNrPJZA.jpg",
+        "photo_url": "https://cdn4.telesco.pe/file/X4Aa9VJZ3QWxYWPff7qKvq5hlFc9sEyxkKC8zSgwSGCuX9RT_JzZekRvdsSMpj8TQx3-nvnxgRc_fnxoda96p1Qhzp5eXKY7jPxvKlL5KmqbDvjkMCu_R4JhEsY_NSI3zbrxxplEqyMg6dukqE8zkIPAmDwYYXk_FNu5mZyp4xhFkxCFwrscqX140EXI1AbyqkzsHrzv2hH4Cz_FbSWKVobTtIH9qoEGpPKNCyJxn4aeEpKpQ5WwgXWlCkCu-gkrZX9fNROBUul0jncboTebR6aZm0BLKUCgvufSlxOwsQgPpXzLqWWdCZKZ3VoyXcqwAnq7sJOmaiKh_2nmBpmHzg.jpg",
         "page_kind": "bot",
         "not_bot": false,
         "dead_streak": 0,
         "error_msg": null,
-        "checked_at": "2026-11-30T13:23:48.334174+00:00",
-        "last_ok_at": "2026-11-30T13:23:48.334174+00:00"
+        "checked_at": "2026-12-07T13:05:51.608252+00:00",
+        "last_ok_at": "2026-12-07T13:05:51.608252+00:00"
       },
       "tags": [
         "游戏",
@@ -2070,20 +2070,20 @@
       "fetch": {
         "status": "ok",
         "http_code": 200,
-        "fetched_at": "2026-11-30T13:23:48.750217+00:00",
+        "fetched_at": "2026-12-07T13:05:51.902380+00:00",
         "title": "TeleTarot",
         "description": "Chatbot provides tarot readings, comprehends queries, enables card selection",
         "extra_raw": null,
         "monthly_users": null,
         "type": "bot",
         "is_verified": false,
-        "photo_url": "https://cdn5.telesco.pe/file/fQ8QnBaSK515Z7FKjqg8aHdkzhx9xxVzJAkimRlejpuHy5IFvH6k6KRa60MVLieHtKk0MHcV7f-hi0TVgrFCNRBWq-I9eywM04x9xK9xDZnOWgSlislH4enNs1ow70viQP1kbozuMN8-Q1ryu-Peai9wnCeMaqcext1NurieO2d4_yFilyZfhNA3auggFIPGF7WIAAKtSxpvdg6Vn0HkHgGSIPDgYjNK1s3-O6bbTZdgd6GEsH1EyyhpnpiWSyl7djg1Tjm4AcdYMkXtpaqXXVDCAd31EuWwwmRpmvmFMYVPEdCXVCcK3JM0Hs898cE4dvF9trK_WgHiJlGijK5DmQ.jpg",
+        "photo_url": "https://cdn5.telesco.pe/file/hQ9h_cH_d4XZ5ngg2vcmkcPqmRfZbsbyvBYr83EPw6fAWu02cvDR_byGpIf2LV9ecjrRMbjP6K8qqcHQA4Am0eCUhiuxxdfz6CTgv8xUg3jxg8x_iG_czHu_3aTSkTxitYFR_jtXH-kekZRkSEK2wd70oNawDJVvIPJBVXMVe90r84owBDmF70pcvecGPmrYQygi6SC2PN1BcOoemK7bRbSx3rhTyOq_BXyWjKeE-mWvWCo-RVB0iyXPg44JfTrCZgFDKTdcmaFw6gnY-CYDhus8maEX6oluheiu4Cc6eH1OvDLP2BHn7ehMV0gWJrtA5agYCBI84Ev20uPMeWRtSA.jpg",
         "page_kind": "bot",
         "not_bot": false,
         "dead_streak": 0,
         "error_msg": null,
-        "checked_at": "2026-11-30T13:23:50.751280+00:00",
-        "last_ok_at": "2026-11-30T13:23:50.751280+00:00"
+        "checked_at": "2026-12-07T13:05:53.903487+00:00",
+        "last_ok_at": "2026-12-07T13:05:53.903487+00:00"
       },
       "tags": [
         "游戏",
@@ -2102,20 +2102,20 @@
       "fetch": {
         "status": "ok",
         "http_code": 200,
-        "fetched_at": "2026-11-30T13:23:51.174917+00:00",
+        "fetched_at": "2026-12-07T13:05:54.196514+00:00",
         "title": "Brightwood Stories 🐰",
         "description": "Play interactive stories and create your own!\n\nSupport: @BrightwoodStories",
         "extra_raw": null,
         "monthly_users": null,
         "type": "bot",
         "is_verified": false,
-        "photo_url": "https://cdn4.telesco.pe/file/Fm_X_1ytFm39AtBrpof6RvnGxK9jWrW1N64lPAbaXukVeat9pQAQtTOlwPJr48KOMFIQy55DvkmFWoK29ktnuGJ3gaf-0Mi-960emlq6AnHf8LQ6vBagLsjrJhW2ZvGwKlrZs6kcQKLJzHu3ccj5xnsQXA6fcQYVzK7bEJkqzRIF0F2dpMiFtmY5-UE1A1so3U_iG6oYcuH11my2Mib39PXfcqnDN_pP-FQMWtZzEgiBRiQqbuFW7WL6aG6EePUOz2BMgIAOoy0hzGodzrRZLWdYFlA_dCWli2eTwuGfPpeSwDTdsoRaievbqhiygNgcSC8XDvf-0MAdQ6mmMfvfAw.jpg",
+        "photo_url": "https://cdn4.telesco.pe/file/HXEL4UkIYTMWuT1egDIkRaUaZydm4qJ9Tb4yzy7-948CMp1Dk9kEjjBfumm35yiSO-EWevuEhS1uCGSbDJA-SnQOceb68_Bd2lJKH5pU5a5IAVy1iIY_nZWqL52CqXPJN0tOwT-23p99-zGc6nXjPOg6uD4SOc01_dF63CXWZQYS9wS-0CH0axCS1X0zHEG8a6n2x4B1pNJ6Gi9OzoydArig4YlEHCaAeFY-yxatKcCOMeMhDYbLgcdJHzcB9gRc6CPe7KPN_Jlyc3umW3fOKgEREmkMOVDRp6jPssI1PfCxc2Pb4rY1vnJDOXrvMDRAi59zZHi_y4mJMR6_fqdbYw.jpg",
         "page_kind": "bot",
         "not_bot": false,
         "dead_streak": 0,
         "error_msg": null,
-        "checked_at": "2026-11-30T13:23:53.175906+00:00",
-        "last_ok_at": "2026-11-30T13:23:53.175906+00:00"
+        "checked_at": "2026-12-07T13:05:56.197504+00:00",
+        "last_ok_at": "2026-12-07T13:05:56.197504+00:00"
       },
       "tags": [
         "游戏",
